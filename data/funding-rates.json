@@ -3,14 +3,37 @@
     {
       "symbol": "BTC",
       "hyperliquid": {
-        "fundingRate": -1.1244e-06,
-        "markPrice": 46932.0,
-        "volume24h": 3509816334.5059
+        "fundingRate": 1.681e-06,
+        "markPrice": 47189.0,
+        "volume24h": 3564904500.4304
       },
       "grvt": {
-        "fundingRate": 0.00075,
-        "markPrice": 46940.015585321,
-        "volume24h": 100390714.63440001
+        "fundingRate": -0.0001375,
+        "markPrice": 47194.328529749,
+        "volume24h": 98842058.1534
+      },
+      "lighter": {
+        "fundingRate": 8.800000000000001e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      },
+      "paradex": {
+        "fundingRate": 1.4835759e-05,
+        "markPrice": 47149.82073808,
+        "volume24h": 4074662.6916599986
+      }
+    },
+    {
+      "symbol": "ETH",
+      "hyperliquid": {
+        "fundingRate": -1.11525e-05,
+        "markPrice": 1528.0,
+        "volume24h": 707450612.2360803
+      },
+      "grvt": {
+        "fundingRate": 0.0007875,
+        "markPrice": 1528.252386409,
+        "volume24h": 48977456.26267
       },
       "lighter": {
         "fundingRate": 1.6e-05,
@@ -18,45 +41,22 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 1.3025723e-05,
-        "markPrice": 46891.7879022,
-        "volume24h": 4101600.328211998
-      }
-    },
-    {
-      "symbol": "ETH",
-      "hyperliquid": {
-        "fundingRate": -1.11888e-05,
-        "markPrice": 1521.61,
-        "volume24h": 704812834.55
-      },
-      "grvt": {
-        "fundingRate": 0.00075,
-        "markPrice": 1521.760001142,
-        "volume24h": 51545503.19027001
-      },
-      "lighter": {
-        "fundingRate": -8.0e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      },
-      "paradex": {
-        "fundingRate": -1.5175797e-05,
-        "markPrice": 1519.70560961,
-        "volume24h": 4196540.578963999
+        "fundingRate": -4.295393e-06,
+        "markPrice": 1526.2768784,
+        "volume24h": 4197107.700043999
       }
     },
     {
       "symbol": "ATOM",
       "hyperliquid": {
-        "fundingRate": 1.06645e-05,
-        "markPrice": 0.8859,
-        "volume24h": 1028049.0792929998
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.8915,
+        "volume24h": 1049670.028808
       },
       "grvt": {
-        "fundingRate": -0.00295,
-        "markPrice": 0.886,
-        "volume24h": 1641042.6452600001
+        "fundingRate": -0.001775,
+        "markPrice": 0.891587349,
+        "volume24h": 1617775.88453
       }
     },
     {
@@ -71,8 +71,103 @@
       "symbol": "DYDX",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.0513,
-        "volume24h": 33632.017769
+        "markPrice": 0.05172,
+        "volume24h": 32706.841822
+      },
+      "lighter": {
+        "fundingRate": -0.000208,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "SOL",
+      "hyperliquid": {
+        "fundingRate": -5.7357e-06,
+        "markPrice": 57.662,
+        "volume24h": 169059925.42000997
+      },
+      "grvt": {
+        "fundingRate": -0.000475,
+        "markPrice": 57.673362578,
+        "volume24h": 18422198.3363
+      },
+      "lighter": {
+        "fundingRate": -8.0e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      },
+      "paradex": {
+        "fundingRate": -5.8282099e-05,
+        "markPrice": 57.61998511,
+        "volume24h": 53142.76634
+      }
+    },
+    {
+      "symbol": "AVAX",
+      "hyperliquid": {
+        "fundingRate": 1.25e-05,
+        "markPrice": 5.291,
+        "volume24h": 6769971.507247997
+      },
+      "grvt": {
+        "fundingRate": -0.00035,
+        "markPrice": 5.288076594,
+        "volume24h": 106713.49100000001
+      },
+      "lighter": {
+        "fundingRate": 4.0e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      },
+      "paradex": {
+        "fundingRate": 5.4501417e-05,
+        "markPrice": 5.28480081,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "BNB",
+      "hyperliquid": {
+        "fundingRate": -2.546e-06,
+        "markPrice": 449.97,
+        "volume24h": 5414079.940500003
+      },
+      "grvt": {
+        "fundingRate": 0.0,
+        "markPrice": 450.515482402,
+        "volume24h": 26319049.553999998
+      },
+      "lighter": {
+        "fundingRate": 8.0e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      },
+      "paradex": {
+        "fundingRate": 6.1311222e-05,
+        "markPrice": 449.63519426,
+        "volume24h": 54.6588
+      }
+    },
+    {
+      "symbol": "APE",
+      "hyperliquid": {
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.04438,
+        "volume24h": 191403.7858689999
+      }
+    },
+    {
+      "symbol": "OP",
+      "hyperliquid": {
+        "fundingRate": -1.5634e-06,
+        "markPrice": 0.05954,
+        "volume24h": 480665.8463810001
+      },
+      "grvt": {
+        "fundingRate": -0.0019375,
+        "markPrice": 0.059549999,
+        "volume24h": 4275028.346848
       },
       "lighter": {
         "fundingRate": -0.00016,
@@ -81,137 +176,42 @@
       }
     },
     {
-      "symbol": "SOL",
-      "hyperliquid": {
-        "fundingRate": -1.53606e-05,
-        "markPrice": 57.4179,
-        "volume24h": 170617876.98989993
-      },
-      "grvt": {
-        "fundingRate": -0.0007875,
-        "markPrice": 57.410000026,
-        "volume24h": 19109244.7999
-      },
-      "lighter": {
-        "fundingRate": -0.000184,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      },
-      "paradex": {
-        "fundingRate": -8.9452685e-05,
-        "markPrice": 57.36000973,
-        "volume24h": 52900.82142
-      }
-    },
-    {
-      "symbol": "AVAX",
-      "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 5.2861,
-        "volume24h": 6780566.723459998
-      },
-      "grvt": {
-        "fundingRate": -0.0011,
-        "markPrice": 5.284684422,
-        "volume24h": 395705.549
-      },
-      "lighter": {
-        "fundingRate": 9.599999999999999e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      },
-      "paradex": {
-        "fundingRate": 2.127076e-05,
-        "markPrice": 5.27755679,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "BNB",
-      "hyperliquid": {
-        "fundingRate": -5.0739e-06,
-        "markPrice": 447.1,
-        "volume24h": 5348024.687800002
-      },
-      "grvt": {
-        "fundingRate": 0.0,
-        "markPrice": 447.640000246,
-        "volume24h": 26346836.592600003
-      },
-      "lighter": {
-        "fundingRate": 7.2e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      },
-      "paradex": {
-        "fundingRate": 4.8186159e-05,
-        "markPrice": 446.73393824,
-        "volume24h": 54.6588
-      }
-    },
-    {
-      "symbol": "APE",
-      "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 0.04408,
-        "volume24h": 193425.3023909999
-      }
-    },
-    {
-      "symbol": "OP",
-      "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 0.05923,
-        "volume24h": 478675.1278220001
-      },
-      "grvt": {
-        "fundingRate": -0.002,
-        "markPrice": 0.059202472,
-        "volume24h": 4233884.390594
-      },
-      "lighter": {
-        "fundingRate": -5.6e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
       "symbol": "LTC",
       "hyperliquid": {
-        "fundingRate": 4.9732e-06,
-        "markPrice": 38.335,
-        "volume24h": 2799967.685140001
+        "fundingRate": 1.25e-05,
+        "markPrice": 38.441,
+        "volume24h": 2801522.6859600013
       },
       "grvt": {
         "fundingRate": 0.00125,
-        "markPrice": 38.309984315,
-        "volume24h": 16203.38356
+        "markPrice": 38.414292389,
+        "volume24h": 16183.354019999999
       },
       "lighter": {
-        "fundingRate": -0.0002,
+        "fundingRate": 1.6e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 1.9435068e-05,
-        "markPrice": 38.27980426,
+        "fundingRate": 3.6787952e-05,
+        "markPrice": 38.38427363,
         "volume24h": 16.1
       }
     },
     {
       "symbol": "ARB",
       "hyperliquid": {
-        "fundingRate": -3.17739e-05,
-        "markPrice": 0.08722,
-        "volume24h": 5079183.694786
+        "fundingRate": -2.11501e-05,
+        "markPrice": 0.08778,
+        "volume24h": 5047862.552896
       },
       "grvt": {
-        "fundingRate": -0.0012875,
-        "markPrice": 0.087239991,
-        "volume24h": 2337442.5222150004
+        "fundingRate": -0.0020375,
+        "markPrice": 0.08778726,
+        "volume24h": 2270274.820231
       },
       "lighter": {
-        "fundingRate": -0.000392,
+        "fundingRate": -0.00021600000000000002,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -219,35 +219,35 @@
     {
       "symbol": "DOGE",
       "hyperliquid": {
-        "fundingRate": -4.4645e-06,
-        "markPrice": 0.043827,
-        "volume24h": 7609014.108815002
+        "fundingRate": -8.28e-08,
+        "markPrice": 0.043927,
+        "volume24h": 7604768.725115
       },
       "grvt": {
         "fundingRate": 0.00125,
-        "markPrice": 0.04383,
-        "volume24h": 2632593.23056
+        "markPrice": 0.043929999,
+        "volume24h": 2605465.13198
       },
       "lighter": {
-        "fundingRate": -8.800000000000001e-05,
+        "fundingRate": 1.6e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -9.123101e-06,
-        "markPrice": 0.04377718,
+        "fundingRate": -1.562114e-06,
+        "markPrice": 0.04389429,
         "volume24h": 51.136579999999995
       }
     },
     {
       "symbol": "INJ",
       "hyperliquid": {
-        "fundingRate": -8.18067e-05,
-        "markPrice": 4.5578,
-        "volume24h": 2202379.35133
+        "fundingRate": -7.67307e-05,
+        "markPrice": 4.5583,
+        "volume24h": 2195587.3292000005
       },
       "lighter": {
-        "fundingRate": -0.000688,
+        "fundingRate": -0.0005600000000000001,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -255,53 +255,53 @@
     {
       "symbol": "SUI",
       "hyperliquid": {
-        "fundingRate": -3.73888e-05,
-        "markPrice": 0.51925,
-        "volume24h": 6389506.634511001
+        "fundingRate": -4.56617e-05,
+        "markPrice": 0.52238,
+        "volume24h": 6259293.969951002
       },
       "grvt": {
-        "fundingRate": -0.003125,
-        "markPrice": 0.5193,
-        "volume24h": 5269043.9103500005
+        "fundingRate": -0.0032875,
+        "markPrice": 0.522439704,
+        "volume24h": 5116162.706459999
       },
       "lighter": {
-        "fundingRate": -0.000248,
+        "fundingRate": -0.00028000000000000003,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -0.000167032952,
-        "markPrice": 0.51869633,
+        "fundingRate": -0.000222281679,
+        "markPrice": 0.52191446,
         "volume24h": 1797.82445
       }
     },
     {
       "symbol": "kPEPE",
       "hyperliquid": {
-        "fundingRate": -5.6257e-06,
-        "markPrice": 0.003424,
-        "volume24h": 8314603.191733002
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.003442,
+        "volume24h": 8434159.807165
       },
       "paradex": {
-        "fundingRate": -7.746985e-05,
-        "markPrice": 0.00341988,
+        "fundingRate": -7.4078155e-05,
+        "markPrice": 0.00344,
         "volume24h": 385.162187
       }
     },
     {
       "symbol": "CRV",
       "hyperliquid": {
-        "fundingRate": -1.11451e-05,
-        "markPrice": 0.12259,
-        "volume24h": 1603261.2365199998
+        "fundingRate": -2.84452e-05,
+        "markPrice": 0.12268,
+        "volume24h": 1597850.8225369994
       },
       "grvt": {
-        "fundingRate": -0.0023875,
-        "markPrice": 0.122562065,
-        "volume24h": 452174.55068
+        "fundingRate": -0.0026625,
+        "markPrice": 0.122683065,
+        "volume24h": 437394.82558
       },
       "lighter": {
-        "fundingRate": -0.00012,
+        "fundingRate": 7.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -310,16 +310,16 @@
       "symbol": "LDO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.20395,
-        "volume24h": 594048.5268260002
+        "markPrice": 0.20548,
+        "volume24h": 536201.954099
       },
       "grvt": {
         "fundingRate": 0.00125,
-        "markPrice": 0.203991977,
-        "volume24h": 2531684.6726
+        "markPrice": 0.205609846,
+        "volume24h": 2520246.0495999996
       },
       "lighter": {
-        "fundingRate": 4.7999999999999994e-05,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -327,32 +327,32 @@
     {
       "symbol": "LINK",
       "hyperliquid": {
-        "fundingRate": 7.9586e-06,
-        "markPrice": 7.0755,
-        "volume24h": 7398759.318070002
+        "fundingRate": 1.25e-05,
+        "markPrice": 7.1018,
+        "volume24h": 7628330.774420002
       },
       "grvt": {
-        "fundingRate": -0.00095,
-        "markPrice": 7.074850043,
-        "volume24h": 2669403.4708700003
+        "fundingRate": -0.0007375,
+        "markPrice": 7.099000006,
+        "volume24h": 2560653.11353
       },
       "lighter": {
-        "fundingRate": 4.0e-05,
+        "fundingRate": 7.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 1.2991519e-05,
-        "markPrice": 7.06729912,
+        "fundingRate": 2.5348466e-05,
+        "markPrice": 7.09264387,
         "volume24h": 257.02058999999997
       }
     },
     {
       "symbol": "STX",
       "hyperliquid": {
-        "fundingRate": -1.77304e-05,
-        "markPrice": 0.16246,
-        "volume24h": 515427.7987930001
+        "fundingRate": -4.61468e-05,
+        "markPrice": 0.1636,
+        "volume24h": 493069.8469080001
       }
     },
     {
@@ -367,13 +367,13 @@
       "symbol": "CFX",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.027305,
-        "volume24h": 38176.997233
+        "markPrice": 0.027492,
+        "volume24h": 34469.285905
       },
       "grvt": {
-        "fundingRate": -0.001675,
-        "markPrice": 0.027311131,
-        "volume24h": 1051156.03018
+        "fundingRate": -0.0004125,
+        "markPrice": 0.02750309,
+        "volume24h": 1046105.42264
       }
     },
     {
@@ -388,11 +388,11 @@
       "symbol": "GMX",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 6.3987,
-        "volume24h": 25789.652098
+        "markPrice": 6.425,
+        "volume24h": 25255.051374
       },
       "lighter": {
-        "fundingRate": -0.00048,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -401,47 +401,47 @@
       "symbol": "SNX",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.10646,
-        "volume24h": 51412.455051
+        "markPrice": 0.10716,
+        "volume24h": 51582.301331
       }
     },
     {
       "symbol": "XRP",
       "hyperliquid": {
-        "fundingRate": 2.1955e-06,
-        "markPrice": 0.717375,
-        "volume24h": 25293180.024079993
+        "fundingRate": 3.9936e-06,
+        "markPrice": 0.72002,
+        "volume24h": 25111642.34693001
       },
       "grvt": {
-        "fundingRate": 0.0009625,
-        "markPrice": 0.7174,
-        "volume24h": 22131011.0603
+        "fundingRate": 0.0008625,
+        "markPrice": 0.720148283,
+        "volume24h": 21444912.17817
       },
       "lighter": {
-        "fundingRate": -8.0e-06,
+        "fundingRate": -2.3999999999999997e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 2.0062637e-05,
-        "markPrice": 0.71654716,
+        "fundingRate": 3.3348204e-05,
+        "markPrice": 0.71928054,
         "volume24h": 193.98789
       }
     },
     {
       "symbol": "BCH",
       "hyperliquid": {
-        "fundingRate": -2.72212e-05,
-        "markPrice": 176.5,
-        "volume24h": 1943609.3170500004
+        "fundingRate": -3.17964e-05,
+        "markPrice": 177.056,
+        "volume24h": 1928999.4136300008
       },
       "grvt": {
         "fundingRate": 0.00125,
-        "markPrice": 176.530000097,
+        "markPrice": 177.030000159,
         "volume24h": 600.41071
       },
       "lighter": {
-        "fundingRate": -8.0e-05,
+        "fundingRate": -0.00029600000000000004,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -449,9 +449,9 @@
     {
       "symbol": "APT",
       "hyperliquid": {
-        "fundingRate": -6.256e-07,
-        "markPrice": 0.3017,
-        "volume24h": 1219424.4154609994
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.3039,
+        "volume24h": 1232984.5886549994
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -462,32 +462,32 @@
     {
       "symbol": "AAVE",
       "hyperliquid": {
-        "fundingRate": 3.03e-08,
-        "markPrice": 90.542,
-        "volume24h": 8028876.963619999
+        "fundingRate": 1.25e-05,
+        "markPrice": 90.316,
+        "volume24h": 8165713.17189
       },
       "grvt": {
-        "fundingRate": -0.0020875,
-        "markPrice": 90.530000026,
-        "volume24h": 2012983.963
+        "fundingRate": -0.0015375,
+        "markPrice": 90.320000018,
+        "volume24h": 1979719.685
       },
       "lighter": {
-        "fundingRate": -0.000112,
+        "fundingRate": 8.800000000000001e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -0.000100095168,
-        "markPrice": 90.38411712,
-        "volume24h": 678.9772
+        "fundingRate": -2.085235e-05,
+        "markPrice": 90.2309271,
+        "volume24h": 391.8772
       }
     },
     {
       "symbol": "COMP",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 9.8432,
-        "volume24h": 269334.4578339999
+        "markPrice": 9.9458,
+        "volume24h": 263119.788742
       }
     },
     {
@@ -501,17 +501,17 @@
     {
       "symbol": "WLD",
       "hyperliquid": {
-        "fundingRate": -0.0001366685,
-        "markPrice": 0.21593,
-        "volume24h": 14385873.711769
+        "fundingRate": -0.0001455526,
+        "markPrice": 0.21883,
+        "volume24h": 14370655.740322992
       },
       "grvt": {
-        "fundingRate": -0.0053875,
-        "markPrice": 0.215700538,
-        "volume24h": 545972.669
+        "fundingRate": -0.0052375,
+        "markPrice": 0.2186,
+        "volume24h": 575126.5926999999
       },
       "lighter": {
-        "fundingRate": -0.001112,
+        "fundingRate": -0.0008799999999999999,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -552,19 +552,19 @@
       "symbol": "YGG",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.017165,
-        "volume24h": 28198.164934
+        "markPrice": 0.017338,
+        "volume24h": 27276.032945
       }
     },
     {
       "symbol": "TRX",
       "hyperliquid": {
-        "fundingRate": -6.60178e-05,
-        "markPrice": 0.28251,
-        "volume24h": 2762947.18163
+        "fundingRate": -2.97527e-05,
+        "markPrice": 0.28302,
+        "volume24h": 2762398.1771400003
       },
       "lighter": {
-        "fundingRate": -0.000272,
+        "fundingRate": -0.000152,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -573,49 +573,49 @@
       "symbol": "kSHIB",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.002901,
-        "volume24h": 1556980.0238289991
+        "markPrice": 0.00291,
+        "volume24h": 1544383.7512919991
       },
       "paradex": {
-        "fundingRate": 7.1491583e-05,
-        "markPrice": 0.00289679,
+        "fundingRate": 8.1848775e-05,
+        "markPrice": 0.00290669,
         "volume24h": 463.155752
       }
     },
     {
       "symbol": "UNI",
       "hyperliquid": {
-        "fundingRate": -1.27801e-05,
-        "markPrice": 4.4575,
-        "volume24h": 8622778.714830002
+        "fundingRate": -2.5301e-06,
+        "markPrice": 4.4791,
+        "volume24h": 8642633.231420001
       },
       "grvt": {
         "fundingRate": 0.00125,
-        "markPrice": 4.459813118,
-        "volume24h": 1822240.883
+        "markPrice": 4.481088975,
+        "volume24h": 1773506.885
       },
       "lighter": {
-        "fundingRate": 4.7999999999999994e-05,
+        "fundingRate": 1.6e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 4.754548e-06,
-        "markPrice": 4.45443365,
+        "fundingRate": 5.295784e-06,
+        "markPrice": 4.47711508,
         "volume24h": 0.0
       }
     },
     {
       "symbol": "SEI",
       "hyperliquid": {
-        "fundingRate": -2.80605e-05,
-        "markPrice": 0.028101,
-        "volume24h": 429321.555255
+        "fundingRate": -3.35636e-05,
+        "markPrice": 0.028398,
+        "volume24h": 422705.135527
       },
       "grvt": {
         "fundingRate": 0.00125,
-        "markPrice": 0.0281,
-        "volume24h": 370423.98769
+        "markPrice": 0.02841291,
+        "volume24h": 353036.86036
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -627,8 +627,8 @@
       "symbol": "RUNE",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.44842,
-        "volume24h": 248594.5476719999
+        "markPrice": 0.45237,
+        "volume24h": 260957.9969849999
       }
     },
     {
@@ -667,8 +667,8 @@
       "symbol": "ZRO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.52357,
-        "volume24h": 2955426.4665969997
+        "markPrice": 0.52552,
+        "volume24h": 2755225.6662779995
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -687,14 +687,14 @@
     {
       "symbol": "DOT",
       "hyperliquid": {
-        "fundingRate": -8.68165e-05,
-        "markPrice": 0.49543,
-        "volume24h": 834070.1325009996
+        "fundingRate": -3.52003e-05,
+        "markPrice": 0.4981,
+        "volume24h": 815484.5529489997
       },
       "grvt": {
-        "fundingRate": -0.0039,
-        "markPrice": 0.495600005,
-        "volume24h": 389632.51921
+        "fundingRate": -0.0037875,
+        "markPrice": 0.497999999,
+        "volume24h": 378020.62226
       },
       "lighter": {
         "fundingRate": -0.000608,
@@ -705,17 +705,17 @@
     {
       "symbol": "BANANA",
       "hyperliquid": {
-        "fundingRate": -3.64801e-05,
-        "markPrice": 4.9501,
-        "volume24h": 4277113.352270001
+        "fundingRate": -0.0002276365,
+        "markPrice": 4.8331,
+        "volume24h": 4191486.4981599986
       }
     },
     {
       "symbol": "TRB",
       "hyperliquid": {
-        "fundingRate": -2.14534e-05,
-        "markPrice": 11.565,
-        "volume24h": 93861.95706
+        "fundingRate": -2.35642e-05,
+        "markPrice": 11.585,
+        "volume24h": 93851.8226
       }
     },
     {
@@ -785,17 +785,17 @@
     {
       "symbol": "BIGTIME",
       "hyperliquid": {
-        "fundingRate": -0.0003820028,
-        "markPrice": 0.00405,
-        "volume24h": 409494.9615709999
+        "fundingRate": -0.0003589278,
+        "markPrice": 0.003987,
+        "volume24h": 416419.1460029999
       }
     },
     {
       "symbol": "KAS",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.020366,
-        "volume24h": 368529.079734
+        "markPrice": 0.020614,
+        "volume24h": 377613.822846
       }
     },
     {
@@ -810,19 +810,19 @@
       "symbol": "BLUR",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.002513,
-        "volume24h": 75067.075988
+        "markPrice": 0.002542,
+        "volume24h": 75062.5777
       }
     },
     {
       "symbol": "TIA",
       "hyperliquid": {
-        "fundingRate": -2.484e-06,
-        "markPrice": 0.23347,
-        "volume24h": 1725090.2839489998
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.23475,
+        "volume24h": 1695265.2188859996
       },
       "lighter": {
-        "fundingRate": 9.599999999999999e-05,
+        "fundingRate": 0.0,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -831,30 +831,30 @@
       "symbol": "BSV",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 13.3516,
-        "volume24h": 119116.00124
+        "markPrice": 13.621,
+        "volume24h": 133245.55722
       }
     },
     {
       "symbol": "ADA",
       "hyperliquid": {
-        "fundingRate": -7.36028e-05,
-        "markPrice": 0.117398,
-        "volume24h": 10271625.338469999
+        "fundingRate": -6.55988e-05,
+        "markPrice": 0.11781,
+        "volume24h": 10245110.267370002
       },
       "grvt": {
-        "fundingRate": -0.0029375,
-        "markPrice": 0.1174679,
-        "volume24h": 2465663.4616
+        "fundingRate": -0.0007,
+        "markPrice": 0.117813297,
+        "volume24h": 2329309.5614
       },
       "lighter": {
-        "fundingRate": -0.000264,
+        "fundingRate": -0.00028000000000000003,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -0.000493548228,
-        "markPrice": 0.11725596,
+        "fundingRate": -0.000357015927,
+        "markPrice": 0.11765399,
         "volume24h": 651.2343
       }
     },
@@ -869,47 +869,47 @@
     {
       "symbol": "MINA",
       "hyperliquid": {
-        "fundingRate": -1.11624e-05,
-        "markPrice": 0.037481,
-        "volume24h": 467930.643631
+        "fundingRate": -5.9102e-05,
+        "markPrice": 0.03789,
+        "volume24h": 457272.446999
       }
     },
     {
       "symbol": "POLYX",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.020298,
-        "volume24h": 17805.53897
+        "markPrice": 0.020376,
+        "volume24h": 17730.743243
       }
     },
     {
       "symbol": "GAS",
       "hyperliquid": {
-        "fundingRate": -1.75391e-05,
-        "markPrice": 0.79753,
-        "volume24h": 16530.305402
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.80065,
+        "volume24h": 17276.527625
       }
     },
     {
       "symbol": "PENDLE",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.912712,
-        "volume24h": 499572.97161
+        "markPrice": 0.91843,
+        "volume24h": 515621.0432000001
       },
       "grvt": {
-        "fundingRate": -0.0003875,
-        "markPrice": 0.913406292,
-        "volume24h": 413822.0673
+        "fundingRate": -1.25e-05,
+        "markPrice": 0.918202385,
+        "volume24h": 396103.8256
       },
       "lighter": {
-        "fundingRate": -0.0006320000000000001,
+        "fundingRate": 5.6e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 3.30622e-05,
-        "markPrice": 0.91234927,
+        "fundingRate": 7.2324585e-05,
+        "markPrice": 0.91719228,
         "volume24h": 0.0
       }
     },
@@ -924,9 +924,9 @@
     {
       "symbol": "FET",
       "hyperliquid": {
-        "fundingRate": 8.2711e-06,
-        "markPrice": 0.067343,
-        "volume24h": 889208.5290599997
+        "fundingRate": -1.60293e-05,
+        "markPrice": 0.067901,
+        "volume24h": 899043.0205259997
       }
     },
     {
@@ -940,14 +940,14 @@
     {
       "symbol": "NEAR",
       "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 2.4205,
-        "volume24h": 85397030.81119001
+        "fundingRate": 1.07318e-05,
+        "markPrice": 2.443,
+        "volume24h": 79993485.94039002
       },
       "grvt": {
         "fundingRate": 0.00125,
-        "markPrice": 2.420907821,
-        "volume24h": 173241.575
+        "markPrice": 2.44284634,
+        "volume24h": 175031.712
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -955,25 +955,25 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 7.7561162e-05,
-        "markPrice": 2.41790929,
+        "fundingRate": 6.8732163e-05,
+        "markPrice": 2.43925247,
         "volume24h": 3995.59419
       }
     },
     {
       "symbol": "MEME",
       "hyperliquid": {
-        "fundingRate": 5.6996e-06,
-        "markPrice": 0.000362,
-        "volume24h": 355415.640852
+        "fundingRate": -1.8149e-06,
+        "markPrice": 0.000366,
+        "volume24h": 362185.0207120001
       }
     },
     {
       "symbol": "ORDI",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 2.0542,
-        "volume24h": 530412.193936
+        "markPrice": 2.0654,
+        "volume24h": 529219.255866
       }
     },
     {
@@ -988,37 +988,37 @@
       "symbol": "NEO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 1.2383,
-        "volume24h": 41847.525249
+        "markPrice": 1.2395,
+        "volume24h": 41436.214604
       }
     },
     {
       "symbol": "ZEN",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 3.4155,
-        "volume24h": 654089.6436080001
+        "markPrice": 3.4536,
+        "volume24h": 658301.8714940002
       },
       "grvt": {
         "fundingRate": 0.00125,
-        "markPrice": 3.411,
-        "volume24h": 398756.17949999997
+        "markPrice": 3.448958466,
+        "volume24h": 376346.7586
       }
     },
     {
       "symbol": "FIL",
       "hyperliquid": {
-        "fundingRate": -4.22424e-05,
-        "markPrice": 0.42294,
-        "volume24h": 898661.9947190002
+        "fundingRate": -4.31613e-05,
+        "markPrice": 0.42385,
+        "volume24h": 883018.6982460005
       },
       "grvt": {
-        "fundingRate": -0.001025,
-        "markPrice": 0.423163833,
-        "volume24h": 323003.83499999996
+        "fundingRate": -0.000925,
+        "markPrice": 0.424352596,
+        "volume24h": 324452.04732
       },
       "lighter": {
-        "fundingRate": -0.000208,
+        "fundingRate": -0.000624,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1027,11 +1027,11 @@
       "symbol": "PYTH",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.036493,
-        "volume24h": 405984.830032
+        "markPrice": 0.036626,
+        "volume24h": 396282.591186
       },
       "lighter": {
-        "fundingRate": -0.000104,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1040,8 +1040,8 @@
       "symbol": "SUSHI",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.12195,
-        "volume24h": 130178.927267
+        "markPrice": 0.12288,
+        "volume24h": 130322.665484
       }
     },
     {
@@ -1056,32 +1056,32 @@
       "symbol": "IMX",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.06436,
-        "volume24h": 203998.522086
+        "markPrice": 0.06445,
+        "volume24h": 209642.832388
       }
     },
     {
       "symbol": "kBONK",
       "hyperliquid": {
-        "fundingRate": -6.44174e-05,
-        "markPrice": 0.001775,
-        "volume24h": 512485.8950799999
+        "fundingRate": -3.62128e-05,
+        "markPrice": 0.001785,
+        "volume24h": 509116.3004249998
       }
     },
     {
       "symbol": "GMT",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.004062,
-        "volume24h": 22294.466624
+        "markPrice": 0.004097,
+        "volume24h": 22740.082311
       }
     },
     {
       "symbol": "SUPER",
       "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 0.093574,
-        "volume24h": 79442.397919
+        "fundingRate": -6.69344e-05,
+        "markPrice": 0.093924,
+        "volume24h": 76133.206828
       }
     },
     {
@@ -1103,59 +1103,59 @@
     {
       "symbol": "JUP",
       "hyperliquid": {
-        "fundingRate": -1.57834e-05,
-        "markPrice": 0.17907,
-        "volume24h": 1754683.8229099994
+        "fundingRate": -2.16239e-05,
+        "markPrice": 0.18045,
+        "volume24h": 1659775.63174
       },
       "grvt": {
-        "fundingRate": -0.0004125,
-        "markPrice": 0.179006622,
-        "volume24h": 3725253.8570999997
+        "fundingRate": 0.000325,
+        "markPrice": 0.180399999,
+        "volume24h": 3656106.5165
       },
       "lighter": {
-        "fundingRate": 9.599999999999999e-05,
+        "fundingRate": 7.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -0.000347645232,
-        "markPrice": 0.1787348,
+        "fundingRate": -0.000241903859,
+        "markPrice": 0.18017456,
         "volume24h": 0.0
       }
     },
     {
       "symbol": "kLUNC",
       "hyperliquid": {
-        "fundingRate": -3.61138e-05,
-        "markPrice": 0.031533,
-        "volume24h": 53671.356559
+        "fundingRate": -0.0001353475,
+        "markPrice": 0.031609,
+        "volume24h": 54471.403976
       }
     },
     {
       "symbol": "RSR",
       "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 0.00089,
-        "volume24h": 23042.834107
+        "fundingRate": -3.79219e-05,
+        "markPrice": 0.000895,
+        "volume24h": 23838.321147
       }
     },
     {
       "symbol": "GALA",
       "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 0.000687,
-        "volume24h": 410400.9343179998
+        "fundingRate": -3.58317e-05,
+        "markPrice": 0.00069,
+        "volume24h": 417384.1467699998
       }
     },
     {
       "symbol": "JTO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.1573,
-        "volume24h": 172219.7840800001
+        "markPrice": 0.158166,
+        "volume24h": 169310.6370100002
       },
       "lighter": {
-        "fundingRate": -2.3999999999999997e-05,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1172,8 +1172,8 @@
       "symbol": "ACE",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.0547,
-        "volume24h": 36732.818592
+        "markPrice": 0.0549,
+        "volume24h": 38884.529253
       }
     },
     {
@@ -1188,13 +1188,13 @@
       "symbol": "WIF",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.10791,
-        "volume24h": 802587.3889199999
+        "markPrice": 0.10828,
+        "volume24h": 796251.8305799997
       },
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 0.107924009,
-        "volume24h": 404261.05000000005
+        "markPrice": 0.10822715,
+        "volume24h": 396109.01794000005
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -1205,73 +1205,73 @@
     {
       "symbol": "CAKE",
       "hyperliquid": {
-        "fundingRate": -0.0001591001,
-        "markPrice": 1.4021,
-        "volume24h": 375540.1054199999
+        "fundingRate": -0.0001186489,
+        "markPrice": 1.4125,
+        "volume24h": 391745.2424599999
       }
     },
     {
       "symbol": "PEOPLE",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.004073,
-        "volume24h": 13634.806468
+        "markPrice": 0.004097,
+        "volume24h": 17223.361311
       }
     },
     {
       "symbol": "ENS",
       "hyperliquid": {
-        "fundingRate": -2.82163e-05,
-        "markPrice": 2.6615,
-        "volume24h": 18776.17721
+        "fundingRate": -5.01136e-05,
+        "markPrice": 2.6797,
+        "volume24h": 20950.291109
       }
     },
     {
       "symbol": "ETC",
       "hyperliquid": {
-        "fundingRate": -5.18222e-05,
-        "markPrice": 4.4364,
-        "volume24h": 317734.191868
+        "fundingRate": -8.72508e-05,
+        "markPrice": 4.4514,
+        "volume24h": 290117.656874
       }
     },
     {
       "symbol": "XAI",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.00404,
-        "volume24h": 86252.114242
+        "markPrice": 0.00409,
+        "volume24h": 86248.115884
       }
     },
     {
       "symbol": "MANTA",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.02626,
-        "volume24h": 8202.808621
+        "markPrice": 0.02648,
+        "volume24h": 8534.7164
       }
     },
     {
       "symbol": "UMA",
       "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 0.19433,
-        "volume24h": 42351.54362
+        "fundingRate": -3.75791e-05,
+        "markPrice": 0.19632,
+        "volume24h": 41771.870804
       }
     },
     {
       "symbol": "ONDO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.12745,
-        "volume24h": 6648144.715330001
+        "markPrice": 0.12829,
+        "volume24h": 7138815.094269996
       },
       "grvt": {
-        "fundingRate": -0.001375,
-        "markPrice": 0.127441355,
-        "volume24h": 410470.92303
+        "fundingRate": -0.0013,
+        "markPrice": 0.128132603,
+        "volume24h": 409581.11176
       },
       "lighter": {
-        "fundingRate": -0.000144,
+        "fundingRate": 6.4e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1280,24 +1280,24 @@
       "symbol": "ALT",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.003522,
-        "volume24h": 28346.498405
+        "markPrice": 0.003555,
+        "volume24h": 28383.128195
       }
     },
     {
       "symbol": "ZETA",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.02136,
-        "volume24h": 232047.7134410001
+        "markPrice": 0.02155,
+        "volume24h": 235132.2718630001
       }
     },
     {
       "symbol": "DYM",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.00765,
-        "volume24h": 73193.47988
+        "markPrice": 0.00773,
+        "volume24h": 73896.021251
       }
     },
     {
@@ -1311,14 +1311,14 @@
     {
       "symbol": "W",
       "hyperliquid": {
-        "fundingRate": 1.1012e-05,
-        "markPrice": 0.00574,
-        "volume24h": 247115.0705409999
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.00576,
+        "volume24h": 245633.938799
       },
       "grvt": {
-        "fundingRate": -0.001025,
-        "markPrice": 0.005736999,
-        "volume24h": 411252.640928
+        "fundingRate": -0.0008125,
+        "markPrice": 0.005758585,
+        "volume24h": 431021.89708
       }
     },
     {
@@ -1333,13 +1333,13 @@
       "symbol": "STRK",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.07317,
-        "volume24h": 23253387.211712006
+        "markPrice": 0.07394,
+        "volume24h": 22447202.16509699
       },
       "grvt": {
-        "fundingRate": -0.0003875,
-        "markPrice": 0.073157969,
-        "volume24h": 2596247.701152
+        "fundingRate": -0.0001,
+        "markPrice": 0.073860748,
+        "volume24h": 2523714.140334
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -1347,9 +1347,9 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 8.4921258e-05,
-        "markPrice": 0.07292235,
-        "volume24h": 571320.1583899998
+        "fundingRate": 8.861691e-05,
+        "markPrice": 0.07380895,
+        "volume24h": 569703.9083899998
       }
     },
     {
@@ -1376,32 +1376,32 @@
     {
       "symbol": "TAO",
       "hyperliquid": {
-        "fundingRate": 7.5437e-06,
-        "markPrice": 144.65,
-        "volume24h": 22156437.613000017
+        "fundingRate": 1.25e-05,
+        "markPrice": 145.21,
+        "volume24h": 21521390.237219997
       },
       "grvt": {
-        "fundingRate": 0.0005,
-        "markPrice": 144.835722426,
-        "volume24h": 841412.3506700001
+        "fundingRate": 0.0006,
+        "markPrice": 145.269734157,
+        "volume24h": 787288.33036
       },
       "lighter": {
-        "fundingRate": -0.00024,
+        "fundingRate": -0.0002,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -7.1857462e-05,
-        "markPrice": 144.62944204,
-        "volume24h": 25978.495359999997
+        "fundingRate": -0.000135164225,
+        "markPrice": 145.06412448,
+        "volume24h": 25946.700159999997
       }
     },
     {
       "symbol": "AR",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 1.9143,
-        "volume24h": 251718.277164
+        "markPrice": 1.9343,
+        "volume24h": 253118.207375
       }
     },
     {
@@ -1415,48 +1415,48 @@
     {
       "symbol": "kFLOKI",
       "hyperliquid": {
-        "fundingRate": -5.66012e-05,
-        "markPrice": 0.013541,
-        "volume24h": 62283.794603
+        "fundingRate": -6.21331e-05,
+        "markPrice": 0.013611,
+        "volume24h": 61873.577249
       }
     },
     {
       "symbol": "BOME",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.000407,
-        "volume24h": 99780.737448
+        "markPrice": 0.000411,
+        "volume24h": 99880.371732
       }
     },
     {
       "symbol": "ETHFI",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.29425,
-        "volume24h": 2342272.761208002
+        "markPrice": 0.29731,
+        "volume24h": 2365169.3124689995
       },
       "lighter": {
-        "fundingRate": -0.000112,
+        "fundingRate": 2.3999999999999997e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -2.0078412e-05,
-        "markPrice": 0.29351679,
+        "fundingRate": 2.2191048e-05,
+        "markPrice": 0.29668998,
         "volume24h": 24.9865
       }
     },
     {
       "symbol": "ENA",
       "hyperliquid": {
-        "fundingRate": 4.7203e-06,
-        "markPrice": 0.111945,
-        "volume24h": 26699228.037989996
+        "fundingRate": 6.5333e-06,
+        "markPrice": 0.11342,
+        "volume24h": 22709453.12568999
       },
       "grvt": {
-        "fundingRate": 0.0003625,
-        "markPrice": 0.111977612,
-        "volume24h": 3005279.09112
+        "fundingRate": 0.000125,
+        "markPrice": 0.113433368,
+        "volume24h": 2826965.72244
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -1464,8 +1464,8 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 9.9275856e-05,
-        "markPrice": 0.1118466,
+        "fundingRate": 9.9003855e-05,
+        "markPrice": 0.11335366,
         "volume24h": 0.0
       }
     },
@@ -1473,8 +1473,8 @@
       "symbol": "MNT",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.1709,
-        "volume24h": 477978.0079699999
+        "markPrice": 0.17049,
+        "volume24h": 446771.5291599999
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -1486,40 +1486,40 @@
       "symbol": "TNSR",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.01158,
-        "volume24h": 66514.656108
+        "markPrice": 0.01164,
+        "volume24h": 64956.96151
       }
     },
     {
       "symbol": "SAGA",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.00977,
-        "volume24h": 57101.639431
+        "markPrice": 0.00979,
+        "volume24h": 57175.182256
       }
     },
     {
       "symbol": "MERL",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.023954,
-        "volume24h": 14531.788062
+        "markPrice": 0.024042,
+        "volume24h": 14580.25388
       }
     },
     {
       "symbol": "HBAR",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.041126,
-        "volume24h": 1044401.2176499995
+        "markPrice": 0.04135,
+        "volume24h": 1032187.9941449998
       },
       "grvt": {
-        "fundingRate": 0.0007125,
-        "markPrice": 0.041110306,
-        "volume24h": 353542.6945
+        "fundingRate": 0.0012375,
+        "markPrice": 0.041329999,
+        "volume24h": 358230.01318999997
       },
       "lighter": {
-        "fundingRate": -0.000128,
+        "fundingRate": -3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1528,16 +1528,16 @@
       "symbol": "POPCAT",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.027852,
-        "volume24h": 6735156.916783999
+        "markPrice": 0.027817,
+        "volume24h": 6738097.217132999
       },
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 0.02785,
-        "volume24h": 532097.7064
+        "markPrice": 0.027819723,
+        "volume24h": 500825.11011
       },
       "lighter": {
-        "fundingRate": 9.599999999999999e-05,
+        "fundingRate": 0.0,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1554,13 +1554,13 @@
       "symbol": "EIGEN",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.0628,
-        "volume24h": 809895.117714
+        "markPrice": 0.0643,
+        "volume24h": 830229.9989690002
       },
       "grvt": {
-        "fundingRate": 0.000375,
-        "markPrice": 0.062667598,
-        "volume24h": 383016.481428
+        "fundingRate": 0.000625,
+        "markPrice": 0.064295077,
+        "volume24h": 403878.889552
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -1572,56 +1572,56 @@
       "symbol": "REZ",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.002313,
-        "volume24h": 62869.547263
+        "markPrice": 0.002322,
+        "volume24h": 61264.834009
       }
     },
     {
       "symbol": "NOT",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.00026,
-        "volume24h": 60970.036493
+        "markPrice": 0.000263,
+        "volume24h": 61857.435124
       }
     },
     {
       "symbol": "TURBO",
       "hyperliquid": {
-        "fundingRate": -0.0001639089,
-        "markPrice": 0.000516,
-        "volume24h": 1289898.579622
+        "fundingRate": -0.0003030871,
+        "markPrice": 0.000512,
+        "volume24h": 1281797.8361369998
       }
     },
     {
       "symbol": "BRETT",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.002297,
-        "volume24h": 28370.926578
+        "markPrice": 0.002327,
+        "volume24h": 28129.707849
       }
     },
     {
       "symbol": "IO",
       "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 0.06012,
-        "volume24h": 92830.7987
+        "fundingRate": -0.000117296,
+        "markPrice": 0.06073,
+        "volume24h": 93382.000537
       }
     },
     {
       "symbol": "ZK",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.006099,
-        "volume24h": 644751.3981160001
+        "markPrice": 0.006173,
+        "volume24h": 655929.7494580003
       },
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 0.006095759,
-        "volume24h": 1685000.376212
+        "markPrice": 0.006171781,
+        "volume24h": 1712179.5230200002
       },
       "lighter": {
-        "fundingRate": 8.0e-05,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1653,9 +1653,9 @@
     {
       "symbol": "RENDER",
       "hyperliquid": {
-        "fundingRate": -5.59597e-05,
-        "markPrice": 0.95236,
-        "volume24h": 526723.181756
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.95873,
+        "volume24h": 538800.646986
       }
     },
     {
@@ -1669,17 +1669,17 @@
     {
       "symbol": "POL",
       "hyperliquid": {
-        "fundingRate": 5.0262e-06,
-        "markPrice": 0.051354,
-        "volume24h": 360766.3799420001
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.051683,
+        "volume24h": 352037.0222950001
       },
       "grvt": {
-        "fundingRate": -0.0020375,
-        "markPrice": 0.051339312,
-        "volume24h": 2190716.43097
+        "fundingRate": -0.00135,
+        "markPrice": 0.051684069,
+        "volume24h": 2191642.31187
       },
       "lighter": {
-        "fundingRate": 8.800000000000001e-05,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1696,16 +1696,16 @@
       "symbol": "CELO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.045825,
-        "volume24h": 18009.861179
+        "markPrice": 0.046267,
+        "volume24h": 17555.034798
       }
     },
     {
       "symbol": "HMSTR",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 8.9e-05,
-        "volume24h": 1417.785944
+        "markPrice": 9.0e-05,
+        "volume24h": 1435.846154
       }
     },
     {
@@ -1728,37 +1728,37 @@
       "symbol": "kNEIRO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.03671,
-        "volume24h": 22481.552764
+        "markPrice": 0.0369,
+        "volume24h": 22171.106824
       }
     },
     {
       "symbol": "GOAT",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.009738,
-        "volume24h": 344623.6940369998
+        "markPrice": 0.009881,
+        "volume24h": 344529.8790119999
       }
     },
     {
       "symbol": "MOODENG",
       "hyperliquid": {
-        "fundingRate": -0.0001142778,
-        "markPrice": 0.022915,
-        "volume24h": 77792.726829
+        "fundingRate": -3.99325e-05,
+        "markPrice": 0.023149,
+        "volume24h": 99335.092222
       },
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 0.022919999,
-        "volume24h": 479107.27405
+        "markPrice": 0.023114992,
+        "volume24h": 476255.77729
       }
     },
     {
       "symbol": "GRASS",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.356,
-        "volume24h": 1237208.4842740004
+        "markPrice": 0.36425,
+        "volume24h": 1334986.0524880008
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -1770,8 +1770,8 @@
       "symbol": "PURR",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.073762,
-        "volume24h": 791606.2825800001
+        "markPrice": 0.074176,
+        "volume24h": 785492.914572
       }
     },
     {
@@ -1785,17 +1785,17 @@
     {
       "symbol": "XLM",
       "hyperliquid": {
-        "fundingRate": -8.51056e-05,
-        "markPrice": 0.10291,
-        "volume24h": 1586213.6068300002
+        "fundingRate": -8.18369e-05,
+        "markPrice": 0.10309,
+        "volume24h": 1586882.0106700005
       },
       "grvt": {
-        "fundingRate": -0.0011375,
-        "markPrice": 0.10295,
-        "volume24h": 443885.96195
+        "fundingRate": -0.0010125,
+        "markPrice": 0.103161008,
+        "volume24h": 434686.01988000004
       },
       "lighter": {
-        "fundingRate": -0.00032,
+        "fundingRate": -0.000504,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1811,28 +1811,28 @@
     {
       "symbol": "SAND",
       "hyperliquid": {
-        "fundingRate": -3.97005e-05,
-        "markPrice": 0.025391,
-        "volume24h": 127271.539421
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.025655,
+        "volume24h": 132064.839805
       }
     },
     {
       "symbol": "IOTA",
       "hyperliquid": {
-        "fundingRate": -3.6616e-06,
-        "markPrice": 0.021602,
-        "volume24h": 69459.998691
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.021673,
+        "volume24h": 69842.296149
       }
     },
     {
       "symbol": "ALGO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.10369,
-        "volume24h": 1936284.8781600003
+        "markPrice": 0.10835,
+        "volume24h": 2027572.40329
       },
       "lighter": {
-        "fundingRate": -0.0007199999999999999,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1841,13 +1841,13 @@
       "symbol": "HYPE",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 67.31,
-        "volume24h": 377159486.5788296
+        "markPrice": 67.9375,
+        "volume24h": 373386577.5076798
       },
       "grvt": {
-        "fundingRate": 0.000625,
-        "markPrice": 67.386063299,
-        "volume24h": 33302545.36897
+        "fundingRate": 0.0006125,
+        "markPrice": 67.97347391,
+        "volume24h": 32538043.732610002
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -1855,41 +1855,41 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 6.5708694e-05,
-        "markPrice": 67.27963146,
-        "volume24h": 110876.95158999998
+        "fundingRate": 9.720096e-06,
+        "markPrice": 67.9231012,
+        "volume24h": 110615.59658999999
       }
     },
     {
       "symbol": "ME",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.02569,
-        "volume24h": 32611.122278
+        "markPrice": 0.02589,
+        "volume24h": 33127.358043
       }
     },
     {
       "symbol": "MOVE",
       "hyperliquid": {
-        "fundingRate": -8.688e-06,
-        "markPrice": 0.003449,
-        "volume24h": 64384.262267
+        "fundingRate": -5.8134e-06,
+        "markPrice": 0.003429,
+        "volume24h": 69476.036441
       }
     },
     {
       "symbol": "VIRTUAL",
       "hyperliquid": {
-        "fundingRate": -2.27549e-05,
-        "markPrice": 0.261,
-        "volume24h": 453196.258884
+        "fundingRate": -6.2392e-06,
+        "markPrice": 0.26335,
+        "volume24h": 456798.5240330001
       },
       "grvt": {
-        "fundingRate": -0.0001,
-        "markPrice": 0.261100652,
-        "volume24h": 629785.5260699999
+        "fundingRate": 0.0006125,
+        "markPrice": 0.2632,
+        "volume24h": 631715.4349700001
       },
       "lighter": {
-        "fundingRate": -0.00012,
+        "fundingRate": -0.00019199999999999998,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1897,17 +1897,17 @@
     {
       "symbol": "PENGU",
       "hyperliquid": {
-        "fundingRate": -1.62509e-05,
-        "markPrice": 0.003369,
-        "volume24h": 3470214.0091969986
+        "fundingRate": -4.8915e-06,
+        "markPrice": 0.003357,
+        "volume24h": 3405323.304771998
       },
       "grvt": {
-        "fundingRate": 0.000625,
-        "markPrice": 0.003367999,
-        "volume24h": 1553768.906194
+        "fundingRate": 0.00055,
+        "markPrice": 0.003356966,
+        "volume24h": 1521281.896724
       },
       "lighter": {
-        "fundingRate": 9.599999999999999e-05,
+        "fundingRate": 4.7999999999999994e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -1916,21 +1916,21 @@
       "symbol": "USUAL",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.00946,
-        "volume24h": 138875.995988
+        "markPrice": 0.00947,
+        "volume24h": 138580.979285
       }
     },
     {
       "symbol": "FARTCOIN",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.06414,
-        "volume24h": 15828645.50039101
+        "markPrice": 0.06357,
+        "volume24h": 15308494.631509012
       },
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 0.06415066,
-        "volume24h": 2487363.8081449997
+        "markPrice": 0.063533308,
+        "volume24h": 2482195.4840019997
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -1955,8 +1955,8 @@
       "symbol": "AIXBT",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.00993,
-        "volume24h": 84460.952833
+        "markPrice": 0.009995,
+        "volume24h": 80237.972834
       }
     },
     {
@@ -1971,8 +1971,8 @@
       "symbol": "BIO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.012339,
-        "volume24h": 202934.028561
+        "markPrice": 0.01248,
+        "volume24h": 202734.122973
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -1984,19 +1984,19 @@
       "symbol": "GRIFFAIN",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.007864,
-        "volume24h": 119159.707037
+        "markPrice": 0.007809,
+        "volume24h": 119279.49853
       }
     },
     {
       "symbol": "SPX",
       "hyperliquid": {
-        "fundingRate": 4.2149e-06,
-        "markPrice": 0.2568,
-        "volume24h": 693863.650171
+        "fundingRate": -3.82416e-05,
+        "markPrice": 0.26063,
+        "volume24h": 701718.7148609997
       },
       "lighter": {
-        "fundingRate": -0.0005600000000000001,
+        "fundingRate": -0.000736,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2004,12 +2004,12 @@
     {
       "symbol": "S",
       "hyperliquid": {
-        "fundingRate": -0.0001113925,
-        "markPrice": 0.022041,
-        "volume24h": 117978.755392
+        "fundingRate": -0.0001295977,
+        "markPrice": 0.02223,
+        "volume24h": 116529.930395
       },
       "lighter": {
-        "fundingRate": -0.001192,
+        "fundingRate": -0.001056,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2018,16 +2018,16 @@
       "symbol": "MORPHO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 1.3451,
-        "volume24h": 588155.67344
+        "markPrice": 1.3586,
+        "volume24h": 594435.0066899996
       },
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 1.344618139,
-        "volume24h": 104211.42856
+        "markPrice": 1.3571,
+        "volume24h": 104271.663
       },
       "lighter": {
-        "fundingRate": -0.00046399999999999995,
+        "fundingRate": 8.800000000000001e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2035,40 +2035,40 @@
     {
       "symbol": "TRUMP",
       "hyperliquid": {
-        "fundingRate": -5.88448e-05,
-        "markPrice": 0.68972,
-        "volume24h": 1888913.9183669998
+        "fundingRate": -4.40334e-05,
+        "markPrice": 0.69542,
+        "volume24h": 1925707.4021659996
       },
       "grvt": {
-        "fundingRate": -0.003375,
-        "markPrice": 0.690186665,
-        "volume24h": 3706975.4392
+        "fundingRate": -0.00265,
+        "markPrice": 0.695692961,
+        "volume24h": 3771135.00437
       },
       "lighter": {
-        "fundingRate": -5.6e-05,
+        "fundingRate": -0.000112,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -0.000383850628,
-        "markPrice": 0.68915676,
+        "fundingRate": -0.000234173967,
+        "markPrice": 0.69456239,
         "volume24h": 127.45070000000001
       }
     },
     {
       "symbol": "MELANIA",
       "hyperliquid": {
-        "fundingRate": -4.03051e-05,
-        "markPrice": 0.03964,
-        "volume24h": 110024.602773
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.03984,
+        "volume24h": 113996.925072
       }
     },
     {
       "symbol": "ANIME",
       "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 0.001904,
-        "volume24h": 14759.419806
+        "fundingRate": -2.34607e-05,
+        "markPrice": 0.001917,
+        "volume24h": 15147.517837
       }
     },
     {
@@ -2083,17 +2083,17 @@
       "symbol": "VVV",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 34.582,
-        "volume24h": 48828266.46303998
+        "markPrice": 35.197,
+        "volume24h": 49389691.38966995
       },
       "lighter": {
-        "fundingRate": 9.599999999999999e-05,
+        "fundingRate": 0.0007920000000000001,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 9.8451084e-05,
-        "markPrice": 34.5448026,
+        "fundingRate": 9.9391193e-05,
+        "markPrice": 35.08867394,
         "volume24h": 4006.544706
       }
     },
@@ -2108,17 +2108,17 @@
     {
       "symbol": "BERA",
       "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 0.06177,
-        "volume24h": 180900.9142359999
+        "fundingRate": -5.03951e-05,
+        "markPrice": 0.06263,
+        "volume24h": 175748.0242339999
       },
       "grvt": {
-        "fundingRate": -0.000525,
-        "markPrice": 0.061742062,
-        "volume24h": 2494985.741625
+        "fundingRate": -0.000675,
+        "markPrice": 0.062599621,
+        "volume24h": 2484034.1908830004
       },
       "lighter": {
-        "fundingRate": 9.599999999999999e-05,
+        "fundingRate": -0.000568,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2135,8 +2135,8 @@
       "symbol": "LAYER",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.031863,
-        "volume24h": 152169.3560699998
+        "markPrice": 0.032107,
+        "volume24h": 152542.6957719998
       }
     },
     {
@@ -2158,17 +2158,17 @@
     {
       "symbol": "KAITO",
       "hyperliquid": {
-        "fundingRate": -9.18217e-05,
-        "markPrice": 0.1003,
-        "volume24h": 392763.4682300001
+        "fundingRate": -4.7531e-05,
+        "markPrice": 0.100496,
+        "volume24h": 378225.2230600001
       },
       "grvt": {
-        "fundingRate": -0.0026125,
-        "markPrice": 0.100299999,
-        "volume24h": 1660141.00967
+        "fundingRate": -0.0002625,
+        "markPrice": 0.100574101,
+        "volume24h": 1609156.691
       },
       "lighter": {
-        "fundingRate": -2.3999999999999997e-05,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2176,22 +2176,22 @@
     {
       "symbol": "NIL",
       "hyperliquid": {
-        "fundingRate": -0.0001072145,
-        "markPrice": 0.031347,
-        "volume24h": 199615.863671
+        "fundingRate": -3.91503e-05,
+        "markPrice": 0.031559,
+        "volume24h": 202535.99439
       }
     },
     {
       "symbol": "PAXG",
       "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 3533.0,
-        "volume24h": 1115091.5934999997
+        "fundingRate": 1.21261e-05,
+        "markPrice": 3534.969,
+        "volume24h": 1120498.5003999996
       },
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 3534.464901611,
-        "volume24h": 1407850.71807
+        "markPrice": 3536.446790119,
+        "volume24h": 1388903.94686
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2199,8 +2199,8 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 9.9996936e-05,
-        "markPrice": 3530.26847959,
+        "fundingRate": 9.9999221e-05,
+        "markPrice": 3532.57133919,
         "volume24h": 0.0
       }
     },
@@ -2216,35 +2216,35 @@
       "symbol": "BABY",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.00457,
-        "volume24h": 54476.763232
+        "markPrice": 0.004619,
+        "volume24h": 55713.238438
       }
     },
     {
       "symbol": "WCT",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.02168,
-        "volume24h": 19630.088572
+        "markPrice": 0.021805,
+        "volume24h": 19641.130504
       }
     },
     {
       "symbol": "HYPER",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.030104,
-        "volume24h": 42504.208154
+        "markPrice": 0.030188,
+        "volume24h": 43509.17444
       }
     },
     {
       "symbol": "ZORA",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.003387,
-        "volume24h": 186242.917736
+        "markPrice": 0.003409,
+        "volume24h": 186485.994167
       },
       "lighter": {
-        "fundingRate": -0.000536,
+        "fundingRate": -2.3999999999999997e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2252,9 +2252,9 @@
     {
       "symbol": "INIT",
       "hyperliquid": {
-        "fundingRate": -0.0001497339,
-        "markPrice": 0.21814,
-        "volume24h": 807219.5391499994
+        "fundingRate": -0.0025047917,
+        "markPrice": 0.21651,
+        "volume24h": 888753.1595799992
       }
     },
     {
@@ -2282,32 +2282,32 @@
       "symbol": "NXPC",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.096099,
-        "volume24h": 10488.616939
+        "markPrice": 0.095773,
+        "volume24h": 10548.641674
       }
     },
     {
       "symbol": "SOPH",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.00049,
-        "volume24h": 26310.773733
+        "markPrice": 0.000493,
+        "volume24h": 25222.648273
       }
     },
     {
       "symbol": "RESOLV",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.006514,
-        "volume24h": 237459.1000620001
+        "markPrice": 0.006675,
+        "volume24h": 239849.1933800001
       }
     },
     {
       "symbol": "SYRUP",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.062726,
-        "volume24h": 101008.87105
+        "markPrice": 0.062874,
+        "volume24h": 101248.82136
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2318,14 +2318,14 @@
     {
       "symbol": "PUMP",
       "hyperliquid": {
-        "fundingRate": 7.8084e-06,
-        "markPrice": 0.003588,
-        "volume24h": 60469602.504689
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.003565,
+        "volume24h": 61678629.982208
       },
       "grvt": {
-        "fundingRate": 0.0006,
-        "markPrice": 0.003585505,
-        "volume24h": 7212210.772771
+        "fundingRate": 0.0004875,
+        "markPrice": 0.003563038,
+        "volume24h": 7194467.446776
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2333,22 +2333,22 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 8.3309336e-05,
-        "markPrice": 0.00357971,
+        "fundingRate": 8.8140116e-05,
+        "markPrice": 0.00355983,
         "volume24h": 442.9007398999999
       }
     },
     {
       "symbol": "PROVE",
       "hyperliquid": {
-        "fundingRate": -9.15605e-05,
-        "markPrice": 0.09335,
-        "volume24h": 262238.91179
+        "fundingRate": -8.56201e-05,
+        "markPrice": 0.093159,
+        "volume24h": 264684.045973
       },
       "grvt": {
-        "fundingRate": -0.0015875,
-        "markPrice": 0.093344445,
-        "volume24h": 423660.85508
+        "fundingRate": -0.000725,
+        "markPrice": 0.093223903,
+        "volume24h": 419688.79016
       }
     },
     {
@@ -2368,13 +2368,13 @@
       "symbol": "XPL",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.022255,
-        "volume24h": 2956619.3058120008
+        "markPrice": 0.022574,
+        "volume24h": 2968491.232042001
       },
       "grvt": {
-        "fundingRate": -0.00035,
-        "markPrice": 0.022239117,
-        "volume24h": 106482.41814
+        "fundingRate": 0.000225,
+        "markPrice": 0.022555746,
+        "volume24h": 105345.70111
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2385,17 +2385,17 @@
     {
       "symbol": "WLFI",
       "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 0.006167,
-        "volume24h": 1566961.8766070006
+        "fundingRate": -2.8073e-05,
+        "markPrice": 0.006231,
+        "volume24h": 1481542.3716570006
       },
       "grvt": {
-        "fundingRate": -0.0015875,
-        "markPrice": 0.006169999,
-        "volume24h": 661485.0531599999
+        "fundingRate": 0.000625,
+        "markPrice": 0.00623132,
+        "volume24h": 661319.62432
       },
       "lighter": {
-        "fundingRate": 9.599999999999999e-05,
+        "fundingRate": -0.000288,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2404,13 +2404,13 @@
       "symbol": "LINEA",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.001677,
-        "volume24h": 112131.174263
+        "markPrice": 0.001682,
+        "volume24h": 109260.313993
       },
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 0.001675664,
-        "volume24h": 381610.802859
+        "markPrice": 0.001680027,
+        "volume24h": 373943.245298
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2422,8 +2422,8 @@
       "symbol": "SKY",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.043002,
-        "volume24h": 561722.476089
+        "markPrice": 0.042976,
+        "volume24h": 545924.1291720001
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2435,16 +2435,16 @@
       "symbol": "ASTER",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.37958,
-        "volume24h": 937560.9033200004
+        "markPrice": 0.38298,
+        "volume24h": 941671.6472400004
       },
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 0.379503306,
-        "volume24h": 3572796.0226999996
+        "markPrice": 0.3828,
+        "volume24h": 3524715.5801999997
       },
       "lighter": {
-        "fundingRate": -0.000128,
+        "fundingRate": -6.4e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2452,17 +2452,17 @@
     {
       "symbol": "AVNT",
       "hyperliquid": {
-        "fundingRate": -0.0010391503,
-        "markPrice": 0.054502,
-        "volume24h": 2766448.5006389995
+        "fundingRate": -0.0010469357,
+        "markPrice": 0.051292,
+        "volume24h": 2961466.5068750004
       },
       "grvt": {
-        "fundingRate": -0.0455125,
-        "markPrice": 0.054677808,
-        "volume24h": 973354.70733
+        "fundingRate": -0.0433125,
+        "markPrice": 0.051359448,
+        "volume24h": 960730.57821
       },
       "lighter": {
-        "fundingRate": -0.007616,
+        "fundingRate": -0.007608,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2471,11 +2471,11 @@
       "symbol": "STBL",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.012892,
-        "volume24h": 45150.721792
+        "markPrice": 0.01303,
+        "volume24h": 47515.709671
       },
       "lighter": {
-        "fundingRate": 9.599999999999999e-05,
+        "fundingRate": 0.00019199999999999998,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2484,11 +2484,11 @@
       "symbol": "0G",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.060319,
-        "volume24h": 201259.532517
+        "markPrice": 0.060678,
+        "volume24h": 203144.171005
       },
       "lighter": {
-        "fundingRate": 8.0e-05,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2497,8 +2497,8 @@
       "symbol": "HEMI",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.002066,
-        "volume24h": 725736.4913930001
+        "markPrice": 0.002084,
+        "volume24h": 696346.1912020001
       }
     },
     {
@@ -2518,11 +2518,11 @@
       "symbol": "2Z",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.011858,
-        "volume24h": 275071.4576559999
+        "markPrice": 0.011905,
+        "volume24h": 266920.965778
       },
       "lighter": {
-        "fundingRate": -0.00048,
+        "fundingRate": -5.6e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2531,13 +2531,13 @@
       "symbol": "ZEC",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 905.2,
-        "volume24h": 439748346.0612995
+        "markPrice": 912.65,
+        "volume24h": 448171497.7044005
       },
       "grvt": {
         "fundingRate": 0.00125,
-        "markPrice": 905.680000181,
-        "volume24h": 144950.31078
+        "markPrice": 912.30901368,
+        "volume24h": 149208.49602999998
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2545,25 +2545,25 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 9.9801647e-05,
-        "markPrice": 904.54719348,
+        "fundingRate": 9.8926728e-05,
+        "markPrice": 911.18812736,
         "volume24h": 5285.322510999999
       }
     },
     {
       "symbol": "MON",
       "hyperliquid": {
-        "fundingRate": -8.0135e-06,
-        "markPrice": 0.008848,
-        "volume24h": 1559058.5531719998
+        "fundingRate": -2.6312e-06,
+        "markPrice": 0.008735,
+        "volume24h": 1540695.2763929998
       },
       "grvt": {
-        "fundingRate": -0.0027,
-        "markPrice": 0.008843848,
-        "volume24h": 422463.96767000004
+        "fundingRate": -0.0033,
+        "markPrice": 0.008719999,
+        "volume24h": 422483.9965
       },
       "lighter": {
-        "fundingRate": -0.000504,
+        "fundingRate": -0.000256,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2572,11 +2572,11 @@
       "symbol": "MET",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.15798,
-        "volume24h": 445509.8563399999
+        "markPrice": 0.15847,
+        "volume24h": 439319.78346
       },
       "lighter": {
-        "fundingRate": -0.0006479999999999999,
+        "fundingRate": -0.000112,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2584,14 +2584,14 @@
     {
       "symbol": "MEGA",
       "hyperliquid": {
-        "fundingRate": 1.57273e-05,
-        "markPrice": 0.034246,
-        "volume24h": 152729.537244
+        "fundingRate": 1.25e-05,
+        "markPrice": 0.034557,
+        "volume24h": 151723.899857
       },
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 0.034209999,
-        "volume24h": 454962.81516
+        "markPrice": 0.0345,
+        "volume24h": 447809.96946
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2602,17 +2602,17 @@
     {
       "symbol": "CC",
       "hyperliquid": {
-        "fundingRate": -5.30108e-05,
-        "markPrice": 0.099114,
-        "volume24h": 812277.9223759999
+        "fundingRate": -3.69875e-05,
+        "markPrice": 0.098621,
+        "volume24h": 796513.7773770001
       },
       "grvt": {
-        "fundingRate": -0.0025625,
-        "markPrice": 0.09893991,
-        "volume24h": 446674.05678
+        "fundingRate": -0.0017125,
+        "markPrice": 0.09847414,
+        "volume24h": 439064.31347
       },
       "lighter": {
-        "fundingRate": -3.2e-05,
+        "fundingRate": -0.00024,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2620,17 +2620,17 @@
     {
       "symbol": "ICP",
       "hyperliquid": {
-        "fundingRate": -0.0001526182,
-        "markPrice": 1.3043,
-        "volume24h": 1959395.6785399998
+        "fundingRate": -0.0001305725,
+        "markPrice": 1.3183,
+        "volume24h": 1970085.5579700002
       },
       "grvt": {
-        "fundingRate": -0.0041,
-        "markPrice": 1.30412902,
-        "volume24h": 364851.83999999997
+        "fundingRate": -0.0017375,
+        "markPrice": 1.31928248,
+        "volume24h": 367866.868
       },
       "lighter": {
-        "fundingRate": -0.00048,
+        "fundingRate": 8.800000000000001e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2639,8 +2639,8 @@
       "symbol": "AERO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.36395,
-        "volume24h": 1765154.6258800009
+        "markPrice": 0.3679,
+        "volume24h": 1735792.8591200009
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2648,20 +2648,20 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 5.322238e-05,
-        "markPrice": 0.36355867,
-        "volume24h": 87.0552
+        "fundingRate": 6.8059798e-05,
+        "markPrice": 0.36757495,
+        "volume24h": 0.0
       }
     },
     {
       "symbol": "STABLE",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.011152,
-        "volume24h": 28496.826055
+        "markPrice": 0.011191,
+        "volume24h": 29341.588703
       },
       "lighter": {
-        "fundingRate": 5.6e-05,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2670,21 +2670,21 @@
       "symbol": "FOGO",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.001262,
-        "volume24h": 706096.014225
+        "markPrice": 0.001284,
+        "volume24h": 722608.7849039998
       }
     },
     {
       "symbol": "LIT",
       "hyperliquid": {
-        "fundingRate": -1.44817e-05,
-        "markPrice": 2.2552,
-        "volume24h": 17179406.56919999
+        "fundingRate": 1.25e-05,
+        "markPrice": 2.294,
+        "volume24h": 16850995.062100004
       },
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 2.254050412,
-        "volume24h": 1577986.56972
+        "markPrice": 2.294597379,
+        "volume24h": 1620853.5952599999
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2692,22 +2692,22 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 1.513939e-06,
-        "markPrice": 2.25153806,
+        "fundingRate": 5.1860464e-05,
+        "markPrice": 2.29444569,
         "volume24h": 150.36717
       }
     },
     {
       "symbol": "XMR",
       "hyperliquid": {
-        "fundingRate": 1.25e-05,
-        "markPrice": 385.31,
-        "volume24h": 11414032.13543
+        "fundingRate": 7.46793e-05,
+        "markPrice": 388.14,
+        "volume24h": 11586302.881610004
       },
       "grvt": {
         "fundingRate": 0.00125,
-        "markPrice": 385.360000076,
-        "volume24h": 593295.9358600001
+        "markPrice": 388.471272128,
+        "volume24h": 579681.97204
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2715,8 +2715,8 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 0.000250830777,
-        "markPrice": 384.88180256,
+        "fundingRate": 0.000351271169,
+        "markPrice": 387.98644474,
         "volume24h": 0.0
       }
     },
@@ -2724,13 +2724,13 @@
       "symbol": "AXS",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.49732,
-        "volume24h": 45159.678404
+        "markPrice": 0.50124,
+        "volume24h": 45428.228409
       },
       "grvt": {
-        "fundingRate": -0.002875,
-        "markPrice": 0.497522793,
-        "volume24h": 657326.4479
+        "fundingRate": -0.0007,
+        "markPrice": 0.501155087,
+        "volume24h": 644698.9175
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2742,8 +2742,8 @@
       "symbol": "DASH",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 31.579,
-        "volume24h": 1028739.2011499999
+        "markPrice": 31.93,
+        "volume24h": 1048270.2795299997
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2755,8 +2755,8 @@
       "symbol": "SKR",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.008412,
-        "volume24h": 42657.170143
+        "markPrice": 0.008461,
+        "volume24h": 42204.795889
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2768,8 +2768,8 @@
       "symbol": "AZTEC",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.007713,
-        "volume24h": 21855.103951
+        "markPrice": 0.007752,
+        "volume24h": 21345.818638
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2781,8 +2781,8 @@
       "symbol": "CHIP",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.020529,
-        "volume24h": 1119641.4806719993
+        "markPrice": 0.020495,
+        "volume24h": 1093518.1223999995
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2794,11 +2794,11 @@
       "symbol": "GRAM",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.66673,
-        "volume24h": 2588353.536949998
+        "markPrice": 0.67286,
+        "volume24h": 2589319.6816799985
       },
       "lighter": {
-        "fundingRate": -0.000272,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2807,8 +2807,8 @@
       "symbol": "CASHCAT",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.045468,
-        "volume24h": 4013499.151663999
+        "markPrice": 0.04653,
+        "volume24h": 4093495.2331609996
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2820,8 +2820,8 @@
       "symbol": "PONS",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.1072,
-        "volume24h": 1158020.4519300002
+        "markPrice": 0.10823,
+        "volume24h": 1117446.0192300004
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2833,8 +2833,8 @@
       "symbol": "USELESS",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.090795,
-        "volume24h": 3178176.2369370013
+        "markPrice": 0.092274,
+        "volume24h": 3127207.302479001
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2846,8 +2846,8 @@
       "symbol": "XTEN",
       "hyperliquid": {
         "fundingRate": 1.25e-05,
-        "markPrice": 0.1569,
-        "volume24h": 747940.2101899997
+        "markPrice": 0.16193,
+        "volume24h": 786993.1428599996
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -2859,11 +2859,11 @@
       "symbol": "AAOI",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 27.868119858,
-        "volume24h": 116936.5955
+        "markPrice": 27.968263683,
+        "volume24h": 115033.0583
       },
       "lighter": {
-        "fundingRate": 3.2e-05,
+        "fundingRate": 0.000128,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2872,17 +2872,17 @@
       "symbol": "AAPL",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 334.7700001,
-        "volume24h": 389407.6936
+        "markPrice": 334.593400222,
+        "volume24h": 391430.2499
       },
       "lighter": {
-        "fundingRate": 4.0e-05,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 6.4602701e-05,
-        "markPrice": 334.35364235,
+        "fundingRate": 5.3171772e-05,
+        "markPrice": 334.09660135,
         "volume24h": 0.0
       }
     },
@@ -2890,25 +2890,25 @@
       "symbol": "AMAT",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 276.795765941,
-        "volume24h": 126048.41769999999
+        "markPrice": 276.957611501,
+        "volume24h": 123639.9479
       }
     },
     {
       "symbol": "AMD",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 449.729368327,
-        "volume24h": 87183.8908
+        "markPrice": 450.53000009,
+        "volume24h": 87104.0066
       },
       "lighter": {
-        "fundingRate": -0.00028000000000000003,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 4.640037e-06,
-        "markPrice": 449.23784841,
+        "fundingRate": 4.0236627e-05,
+        "markPrice": 450.03933571,
         "volume24h": 0.0
       }
     },
@@ -2916,17 +2916,17 @@
       "symbol": "AMZN",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 264.031787393,
-        "volume24h": 343847.93559999997
+        "markPrice": 264.300000053,
+        "volume24h": 330227.9523
       },
       "lighter": {
-        "fundingRate": -0.00068,
+        "fundingRate": 1.6e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -0.000119999618,
-        "markPrice": 263.7948195,
+        "fundingRate": -6.688973e-06,
+        "markPrice": 263.90799594,
         "volume24h": 0.0
       }
     },
@@ -2934,19 +2934,19 @@
       "symbol": "ANTHROPIC",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 140.122918905,
-        "volume24h": 117956.0461
+        "markPrice": 140.300000028,
+        "volume24h": 116986.94
       }
     },
     {
       "symbol": "ARM",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 165.359985198,
-        "volume24h": 119400.4
+        "markPrice": 165.607196772,
+        "volume24h": 118062.9541
       },
       "lighter": {
-        "fundingRate": -0.000104,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -2955,8 +2955,8 @@
       "symbol": "ASML",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 1330.095088432,
-        "volume24h": 110080.3395
+        "markPrice": 1329.540000265,
+        "volume24h": 109238.2396
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -2968,16 +2968,16 @@
       "symbol": "ASTS",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 24.019997849,
-        "volume24h": 124407.7868
+        "markPrice": 24.020000005,
+        "volume24h": 128209.2395
       }
     },
     {
       "symbol": "AVGO",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 378.950000322,
-        "volume24h": 280447.5185
+        "markPrice": 379.113791008,
+        "volume24h": 271320.5599
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -2989,8 +2989,8 @@
       "symbol": "AXTI",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 29.728968235,
-        "volume24h": 121207.1043
+        "markPrice": 29.768817498,
+        "volume24h": 119092.5766
       },
       "lighter": {
         "fundingRate": 0.0,
@@ -3002,8 +3002,8 @@
       "symbol": "BABA",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 81.049719552,
-        "volume24h": 175139.4582
+        "markPrice": 81.08081078,
+        "volume24h": 175316.76559999998
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3014,36 +3014,36 @@
     {
       "symbol": "BARD",
       "grvt": {
-        "fundingRate": -7.5e-05,
-        "markPrice": 0.087117336,
-        "volume24h": 372327.91952
+        "fundingRate": 0.0001875,
+        "markPrice": 0.08796,
+        "volume24h": 377461.14808
       }
     },
     {
       "symbol": "BASED",
       "grvt": {
         "fundingRate": 0.002175,
-        "markPrice": 0.050479599,
-        "volume24h": 279320.74211999995
+        "markPrice": 0.051324125,
+        "volume24h": 286397.03787
       }
     },
     {
       "symbol": "BBX",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 14.025656619,
-        "volume24h": 118840.98198000001
+        "markPrice": 14.033000012,
+        "volume24h": 118355.94256
       }
     },
     {
       "symbol": "BE",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 193.620000106,
-        "volume24h": 132784.55949999997
+        "markPrice": 194.310000174,
+        "volume24h": 130667.4464
       },
       "lighter": {
-        "fundingRate": -0.000336,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3052,8 +3052,8 @@
       "symbol": "BMNR",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 12.030000006,
-        "volume24h": 111797.4437
+        "markPrice": 12.10000001,
+        "volume24h": 109211.09659999999
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3065,40 +3065,40 @@
       "symbol": "BRKB",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 586.490000323,
-        "volume24h": 123644.8555
+        "markPrice": 586.920000528,
+        "volume24h": 122701.5286
       }
     },
     {
       "symbol": "BX",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 110.290000061,
-        "volume24h": 91910.51550000001
+        "markPrice": 110.262378439,
+        "volume24h": 92691.37909999999
       }
     },
     {
       "symbol": "BZ",
       "grvt": {
-        "fundingRate": 0.0,
-        "markPrice": 97.941575881,
-        "volume24h": 434006.80649999995
+        "fundingRate": 0.002875,
+        "markPrice": 98.840000089,
+        "volume24h": 431315.955
       },
       "paradex": {
-        "fundingRate": 0.000717954212,
-        "markPrice": 97.84171976,
-        "volume24h": 1630.7469999999998
+        "fundingRate": 0.000879661661,
+        "markPrice": 98.73778936,
+        "volume24h": 1699.165
       }
     },
     {
       "symbol": "CBRS",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 106.719902929,
-        "volume24h": 151344.1116
+        "markPrice": 106.915590003,
+        "volume24h": 149212.32890000002
       },
       "lighter": {
-        "fundingRate": -0.000128,
+        "fundingRate": 0.000104,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3106,39 +3106,39 @@
     {
       "symbol": "CL",
       "grvt": {
-        "fundingRate": 0.0,
-        "markPrice": 88.922008282,
-        "volume24h": 971438.8577
+        "fundingRate": 0.0048875,
+        "markPrice": 89.824335307,
+        "volume24h": 983381.8022
       },
       "paradex": {
-        "fundingRate": 0.0008696479,
-        "markPrice": 88.81086249,
-        "volume24h": 9123.855
+        "fundingRate": 0.001788165374,
+        "markPrice": 89.62689689,
+        "volume24h": 9409.455
       }
     },
     {
       "symbol": "COHR",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 228.88288726,
-        "volume24h": 118715.6582
+        "markPrice": 229.226786537,
+        "volume24h": 117589.36739999999
       }
     },
     {
       "symbol": "COIN",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 90.160706881,
-        "volume24h": 577174.714
+        "markPrice": 90.708008082,
+        "volume24h": 591029.8826
       },
       "lighter": {
-        "fundingRate": -0.000368,
+        "fundingRate": 0.000496,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 9.1877298e-05,
-        "markPrice": 90.08437583,
+        "fundingRate": 0.000283702727,
+        "markPrice": 90.61441492,
         "volume24h": 462.11
       }
     },
@@ -3146,25 +3146,25 @@
       "symbol": "COPPER",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 5.982090489,
-        "volume24h": 612453.27697
+        "markPrice": 6.000915874,
+        "volume24h": 586279.5183
       }
     },
     {
       "symbol": "CRCL",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 42.010000037,
-        "volume24h": 973181.1442
+        "markPrice": 42.179147728,
+        "volume24h": 966029.0027999999
       },
       "lighter": {
-        "fundingRate": -0.000344,
+        "fundingRate": 0.000144,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 8.0687259e-05,
-        "markPrice": 41.98352266,
+        "fundingRate": 0.000170580386,
+        "markPrice": 42.12728685,
         "volume24h": 0.0
       }
     },
@@ -3172,28 +3172,28 @@
       "symbol": "CRDO",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 84.252538204,
-        "volume24h": 116349.8044
+        "markPrice": 84.548291618,
+        "volume24h": 114799.60680000001
       }
     },
     {
       "symbol": "CRM",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 150.540000136,
-        "volume24h": 110509.4901
+        "markPrice": 150.493655466,
+        "volume24h": 106692.0674
       }
     },
     {
       "symbol": "CRWD",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 262.173604122,
-        "volume24h": 116875.1828
+        "markPrice": 263.178492693,
+        "volume24h": 115203.37479999999
       },
       "paradex": {
-        "fundingRate": 4.7653563e-05,
-        "markPrice": 261.78246919,
+        "fundingRate": 9.5999162e-05,
+        "markPrice": 262.74323929,
         "volume24h": 0.0
       }
     },
@@ -3201,11 +3201,11 @@
       "symbol": "CRWV",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 48.987279796,
-        "volume24h": 162850.7491
+        "markPrice": 49.169683896,
+        "volume24h": 159896.0913
       },
       "lighter": {
-        "fundingRate": -0.000616,
+        "fundingRate": 0.000264,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3214,16 +3214,16 @@
       "symbol": "CSCO",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 133.437782428,
-        "volume24h": 153137.2861
+        "markPrice": 133.450000039,
+        "volume24h": 143927.72019999998
       }
     },
     {
       "symbol": "DELL",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 343.142605694,
-        "volume24h": 117969.29759999999
+        "markPrice": 343.750000103,
+        "volume24h": 116979.5707
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3231,8 +3231,8 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -2.4222397e-05,
-        "markPrice": 342.73963929,
+        "fundingRate": 5.1266004e-05,
+        "markPrice": 343.31222383,
         "volume24h": 0.0
       }
     },
@@ -3240,25 +3240,25 @@
       "symbol": "DIS",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 132.199149474,
-        "volume24h": 73845.46919999999
+        "markPrice": 132.226391931,
+        "volume24h": 75289.38279999999
       }
     },
     {
       "symbol": "DRAM",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 36.176515568,
-        "volume24h": 156357.4964
+        "markPrice": 36.282800455,
+        "volume24h": 155539.5932
       },
       "lighter": {
-        "fundingRate": -0.000608,
+        "fundingRate": 8.800000000000001e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -3.954266e-05,
-        "markPrice": 36.12943331,
+        "fundingRate": 5.2457158e-05,
+        "markPrice": 36.22870418,
         "volume24h": 59397.6994
       }
     },
@@ -3266,33 +3266,33 @@
       "symbol": "EWJ",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 88.380000066,
-        "volume24h": 359958.2896
+        "markPrice": 88.403327359,
+        "volume24h": 364077.745
       }
     },
     {
       "symbol": "EWT",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 74.015773069,
-        "volume24h": 115722.3242
+        "markPrice": 74.141880515,
+        "volume24h": 115208.7975
       }
     },
     {
       "symbol": "EWY",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 120.507494729,
-        "volume24h": 470486.6019
+        "markPrice": 120.730602611,
+        "volume24h": 460378.34239999996
       },
       "lighter": {
-        "fundingRate": -0.000256,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -5.09952e-06,
-        "markPrice": 120.33873561,
+        "fundingRate": 3.2977761e-05,
+        "markPrice": 120.46606336,
         "volume24h": 0.0
       }
     },
@@ -3300,49 +3300,49 @@
       "symbol": "EWZ",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 29.517052287,
-        "volume24h": 94374.1851
+        "markPrice": 29.560959458,
+        "volume24h": 98055.4919
       }
     },
     {
       "symbol": "FLNC",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 5.624999554,
-        "volume24h": 100673.08241999999
+        "markPrice": 5.639000002,
+        "volume24h": 98857.68812
       }
     },
     {
       "symbol": "GIGGLE",
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 16.638412294,
-        "volume24h": 407116.9537
+        "markPrice": 16.750000009,
+        "volume24h": 398085.0578
       }
     },
     {
       "symbol": "GLW",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 98.958473694,
-        "volume24h": 132090.5191
+        "markPrice": 99.080000054,
+        "volume24h": 130783.1028
       }
     },
     {
       "symbol": "GOOGL",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 274.281279067,
-        "volume24h": 465264.3192
+        "markPrice": 274.51000015,
+        "volume24h": 460347.6913
       },
       "lighter": {
-        "fundingRate": -0.00017600000000000002,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -5.3708144e-05,
-        "markPrice": 273.9667797,
+        "fundingRate": 1.9991597e-05,
+        "markPrice": 274.16402222,
         "volume24h": 21.988
       }
     },
@@ -3350,24 +3350,24 @@
       "symbol": "GRVT",
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 0.132701327,
-        "volume24h": 64234.8445
+        "markPrice": 0.132721992,
+        "volume24h": 64159.7402
       }
     },
     {
       "symbol": "GS",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 779.187792323,
-        "volume24h": 93024.4549
+        "markPrice": 779.514025229,
+        "volume24h": 88482.3509
       }
     },
     {
       "symbol": "HANMI",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 118.581185879,
-        "volume24h": 113414.7743
+        "markPrice": 118.898084211,
+        "volume24h": 120685.3008
       },
       "lighter": {
         "fundingRate": 0.0,
@@ -3379,25 +3379,25 @@
       "symbol": "HD",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 318.42000027,
-        "volume24h": 90145.3165
+        "markPrice": 318.670000175,
+        "volume24h": 89670.0687
       }
     },
     {
       "symbol": "HOOD",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 67.310000057,
-        "volume24h": 1993900.8669
+        "markPrice": 67.544229334,
+        "volume24h": 1992582.9518
       },
       "lighter": {
-        "fundingRate": -0.00029600000000000004,
+        "fundingRate": 0.00012,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 2.650343e-06,
-        "markPrice": 67.2239815,
+        "fundingRate": 8.3182854e-05,
+        "markPrice": 67.46982792,
         "volume24h": 68.84
       }
     },
@@ -3405,11 +3405,11 @@
       "symbol": "HYUNDAI",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 231.370000197,
-        "volume24h": 109422.7111
+        "markPrice": 231.570762994,
+        "volume24h": 112093.6507
       },
       "lighter": {
-        "fundingRate": -0.0003380192,
+        "fundingRate": 5.0e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3418,16 +3418,16 @@
       "symbol": "H",
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 0.003830999,
-        "volume24h": 414326.43713700003
+        "markPrice": 0.003868634,
+        "volume24h": 400997.15022
       }
     },
     {
       "symbol": "IBM",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 277.380000235,
-        "volume24h": 94181.92180000001
+        "markPrice": 277.540000153,
+        "volume24h": 96555.7227
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3439,17 +3439,17 @@
       "symbol": "INTC",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 53.592935309,
-        "volume24h": 1294593.597
+        "markPrice": 53.740000029,
+        "volume24h": 1294250.0843
       },
       "lighter": {
-        "fundingRate": -0.000208,
+        "fundingRate": 0.00017600000000000002,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -4.2600927e-05,
-        "markPrice": 53.53953862,
+        "fundingRate": 5.077343e-05,
+        "markPrice": 53.67716381,
         "volume24h": 0.0
       }
     },
@@ -3457,11 +3457,11 @@
       "symbol": "IREN",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 11.87000001,
-        "volume24h": 124142.95569999999
+        "markPrice": 11.950045861,
+        "volume24h": 126080.8463
       },
       "lighter": {
-        "fundingRate": -0.000168,
+        "fundingRate": 0.000744,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3470,8 +3470,8 @@
       "symbol": "IWM",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 257.540487289,
-        "volume24h": 112462.6555
+        "markPrice": 257.19718669,
+        "volume24h": 111345.8217
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3483,43 +3483,43 @@
       "symbol": "JPM",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 303.370000258,
-        "volume24h": 68170.923
+        "markPrice": 303.440000166,
+        "volume24h": 68202.7765
       }
     },
     {
       "symbol": "KAIA",
       "grvt": {
-        "fundingRate": -0.000375,
-        "markPrice": 0.023770835,
-        "volume24h": 386269.2861
+        "fundingRate": 0.000625,
+        "markPrice": 0.024001698,
+        "volume24h": 399551.21751999995
       }
     },
     {
       "symbol": "KBONK",
       "grvt": {
-        "fundingRate": -0.0032,
-        "markPrice": 0.001773999,
-        "volume24h": 2478694.199093
+        "fundingRate": -0.0035875,
+        "markPrice": 0.001783999,
+        "volume24h": 2422836.861276
       }
     },
     {
       "symbol": "KODEX200",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 57.312270165,
-        "volume24h": 126442.3205
+        "markPrice": 57.350383586,
+        "volume24h": 133383.0556
       }
     },
     {
       "symbol": "KORU",
       "grvt": {
-        "fundingRate": -0.0023375,
-        "markPrice": 5.303999998,
-        "volume24h": 64335.91027
+        "fundingRate": 0.0,
+        "markPrice": 5.333052984,
+        "volume24h": 64043.33389
       },
       "lighter": {
-        "fundingRate": -0.001224,
+        "fundingRate": 1.6e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3527,49 +3527,49 @@
     {
       "symbol": "KPEPE",
       "grvt": {
-        "fundingRate": -0.0014,
-        "markPrice": 0.003423499,
-        "volume24h": 2393903.715036
+        "fundingRate": -0.00195,
+        "markPrice": 0.00344195,
+        "volume24h": 2313716.3843090003
       }
     },
     {
       "symbol": "KSHIB",
       "grvt": {
-        "fundingRate": -0.0010125,
-        "markPrice": 0.002903292,
-        "volume24h": 738788.164129
+        "fundingRate": -0.0013375,
+        "markPrice": 0.002910261,
+        "volume24h": 715959.109246
       }
     },
     {
       "symbol": "KSTR",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 17.309319271,
-        "volume24h": 108273.9633
+        "markPrice": 17.322922103,
+        "volume24h": 112266.8537
       }
     },
     {
       "symbol": "LA",
       "grvt": {
-        "fundingRate": -0.0028125,
-        "markPrice": 0.02855724,
-        "volume24h": 453024.27907299995
+        "fundingRate": 0.0002,
+        "markPrice": 0.028780285,
+        "volume24h": 455291.97872899997
       }
     },
     {
       "symbol": "LGELECTRONICS",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 124.145298018,
-        "volume24h": 100937.918
+        "markPrice": 124.130000111,
+        "volume24h": 108553.2956
       }
     },
     {
       "symbol": "LITE",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 577.932429238,
-        "volume24h": 193090.7478
+        "markPrice": 579.813390445,
+        "volume24h": 195253.1978
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3581,12 +3581,12 @@
       "symbol": "LLY",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 1321.855774213,
-        "volume24h": 98317.36660000001
+        "markPrice": 1320.940001189,
+        "volume24h": 99439.0375
       },
       "paradex": {
-        "fundingRate": 5.0000521e-05,
-        "markPrice": 1320.00422291,
+        "fundingRate": 5.0000133e-05,
+        "markPrice": 1319.49496822,
         "volume24h": 0.0
       }
     },
@@ -3594,17 +3594,17 @@
       "symbol": "META",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 685.69738327,
-        "volume24h": 485715.6262
+        "markPrice": 686.060000618,
+        "volume24h": 477054.4174
       },
       "lighter": {
-        "fundingRate": -0.00029600000000000004,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -6.322094e-06,
-        "markPrice": 685.04145618,
+        "fundingRate": 2.9602984e-05,
+        "markPrice": 685.37324907,
         "volume24h": 0.0
       }
     },
@@ -3612,11 +3612,11 @@
       "symbol": "MINIMAX",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 21.750669674,
-        "volume24h": 125396.09030000001
+        "markPrice": 21.790000019,
+        "volume24h": 125375.9012
       },
       "lighter": {
-        "fundingRate": 6.4e-05,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3625,8 +3625,8 @@
       "symbol": "MRNA",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 250.200000187,
-        "volume24h": 106059.0505
+        "markPrice": 250.770000225,
+        "volume24h": 104363.8806
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3634,8 +3634,8 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 4.0550279e-05,
-        "markPrice": 249.95479282,
+        "fundingRate": 4.7610904e-05,
+        "markPrice": 250.44274921,
         "volume24h": 0.0
       }
     },
@@ -3643,17 +3643,17 @@
       "symbol": "MRVL",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 149.572715549,
-        "volume24h": 203891.23070000001
+        "markPrice": 149.990000135,
+        "volume24h": 200957.5221
       },
       "lighter": {
-        "fundingRate": -0.00032,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -8.1289258e-05,
-        "markPrice": 149.41878888,
+        "fundingRate": 2.4964828e-05,
+        "markPrice": 149.81592014,
         "volume24h": 0.0
       }
     },
@@ -3661,17 +3661,17 @@
       "symbol": "MSFT",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 447.723838217,
-        "volume24h": 321310.69220000005
+        "markPrice": 448.194305165,
+        "volume24h": 322075.6775
       },
       "lighter": {
-        "fundingRate": -4.0e-05,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 4.6625352e-05,
-        "markPrice": 447.31293283,
+        "fundingRate": 5.3352483e-05,
+        "markPrice": 447.79559342,
         "volume24h": 0.0
       }
     },
@@ -3679,17 +3679,17 @@
       "symbol": "MSTR",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 60.310898206,
-        "volume24h": 721338.2627
+        "markPrice": 60.800000055,
+        "volume24h": 722543.6177000001
       },
       "lighter": {
-        "fundingRate": -0.0007679999999999999,
+        "fundingRate": 0.000472,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 2.941117e-05,
-        "markPrice": 60.26892689,
+        "fundingRate": 0.000453358085,
+        "markPrice": 60.72698654,
         "volume24h": 278642.689
       }
     },
@@ -3697,29 +3697,29 @@
       "symbol": "MU",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 655.198960602,
-        "volume24h": 344484.8238
+        "markPrice": 657.360000592,
+        "volume24h": 344668.64139999996
       },
       "lighter": {
-        "fundingRate": -0.00043999999999999996,
+        "fundingRate": 0.00023199999999999997,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -3.850643e-05,
-        "markPrice": 654.82443361,
+        "fundingRate": 0.00011747568,
+        "markPrice": 656.51688635,
         "volume24h": 137005.58599999998
       }
     },
     {
       "symbol": "NATGAS",
       "grvt": {
-        "fundingRate": 0.0170625,
-        "markPrice": 2.821995809,
-        "volume24h": 242026.7202
+        "fundingRate": 0.016225,
+        "markPrice": 2.826162871,
+        "volume24h": 239728.9999
       },
       "lighter": {
-        "fundingRate": 0.007072,
+        "fundingRate": 0.002336,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3728,19 +3728,19 @@
       "symbol": "NAVER",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 115.397328627,
-        "volume24h": 103197.9644
+        "markPrice": 115.470000104,
+        "volume24h": 101727.4984
       }
     },
     {
       "symbol": "NBIS",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 81.809878507,
-        "volume24h": 134490.0772
+        "markPrice": 82.070000073,
+        "volume24h": 132853.4705
       },
       "lighter": {
-        "fundingRate": -0.000496,
+        "fundingRate": 0.00028000000000000003,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3749,8 +3749,8 @@
       "symbol": "NFLX",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 61.327268398,
-        "volume24h": 115121.6397
+        "markPrice": 61.35593788,
+        "volume24h": 118601.6178
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3762,16 +3762,16 @@
       "symbol": "NOK",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 8.010173038,
-        "volume24h": 106468.04352
+        "markPrice": 8.007010154,
+        "volume24h": 105778.87412
       }
     },
     {
       "symbol": "NOW",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 79.251473036,
-        "volume24h": 119854.174
+        "markPrice": 79.125728448,
+        "volume24h": 121209.16219999999
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3783,17 +3783,17 @@
       "symbol": "NVDA",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 131.195295697,
-        "volume24h": 465229.3496
+        "markPrice": 131.630164538,
+        "volume24h": 463070.4003
       },
       "lighter": {
-        "fundingRate": 4.7999999999999994e-05,
+        "fundingRate": 0.000424,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 0.000150510718,
-        "markPrice": 131.076951,
+        "fundingRate": 0.000169915745,
+        "markPrice": 131.4719514,
         "volume24h": 50506.534400000004
       }
     },
@@ -3801,27 +3801,27 @@
       "symbol": "NVO",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 39.52370788,
-        "volume24h": 120765.6631
+        "markPrice": 39.510000035,
+        "volume24h": 119873.7739
       }
     },
     {
       "symbol": "ONDS",
       "grvt": {
-        "fundingRate": 0.0,
-        "markPrice": 4.710000002,
-        "volume24h": 119249.71067
+        "fundingRate": 0.001475,
+        "markPrice": 4.756000004,
+        "volume24h": 121361.27684
       }
     },
     {
       "symbol": "OPENAI",
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 1368.279200615,
-        "volume24h": 89352.4333
+        "markPrice": 1368.836501233,
+        "volume24h": 88554.93280000001
       },
       "lighter": {
-        "fundingRate": 8.0e-06,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3830,8 +3830,8 @@
       "symbol": "ORCL",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 106.971780322,
-        "volume24h": 150609.75040000002
+        "markPrice": 107.211740254,
+        "volume24h": 146192.4696
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3843,25 +3843,25 @@
       "symbol": "PAYP",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 13.992500006,
-        "volume24h": 465387.6508
+        "markPrice": 13.992564886,
+        "volume24h": 469788.924
       }
     },
     {
       "symbol": "PLTR",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 205.300000092,
-        "volume24h": 357959.8799
+        "markPrice": 205.816332744,
+        "volume24h": 350080.48439999996
       },
       "lighter": {
-        "fundingRate": 0.000304,
+        "fundingRate": 0.0004,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 0.000230630023,
-        "markPrice": 205.03800484,
+        "fundingRate": 0.000127818918,
+        "markPrice": 205.61363807,
         "volume24h": 0.0
       }
     },
@@ -3869,8 +3869,8 @@
       "symbol": "QCOM",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 155.59806552,
-        "volume24h": 154986.47830000002
+        "markPrice": 155.843790564,
+        "volume24h": 153950.3223
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3882,19 +3882,19 @@
       "symbol": "QNTX",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 56.242730771,
-        "volume24h": 122308.0255
+        "markPrice": 56.179440686,
+        "volume24h": 122801.041
       }
     },
     {
       "symbol": "QQQ",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 650.898445078,
-        "volume24h": 215414.3602
+        "markPrice": 651.800765676,
+        "volume24h": 204407.8369
       },
       "lighter": {
-        "fundingRate": 2.3999999999999997e-05,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3903,8 +3903,8 @@
       "symbol": "RIVER",
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 1.0082,
-        "volume24h": 388693.21417000005
+        "markPrice": 1.006853745,
+        "volume24h": 387243.63708
       },
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -3916,8 +3916,8 @@
       "symbol": "RKLB",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 50.553401476,
-        "volume24h": 173837.4307
+        "markPrice": 50.621374562,
+        "volume24h": 171883.31
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -3929,27 +3929,27 @@
       "symbol": "SAHARA",
       "grvt": {
         "fundingRate": 0.000625,
-        "markPrice": 0.003538194,
-        "volume24h": 493475.772903
+        "markPrice": 0.003573999,
+        "volume24h": 492400.11670899997
       }
     },
     {
       "symbol": "SAMSUNGEM",
       "grvt": {
-        "fundingRate": 0.0009,
-        "markPrice": 649.702500292,
-        "volume24h": 108554.6112
+        "fundingRate": 0.0011,
+        "markPrice": 649.343535242,
+        "volume24h": 113412.6287
       }
     },
     {
       "symbol": "SAMSUNG",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 125.310762811,
-        "volume24h": 126817.0188
+        "markPrice": 125.690000063,
+        "volume24h": 126531.2849
       },
       "lighter": {
-        "fundingRate": -0.0008886072,
+        "fundingRate": 0.000217188,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3958,11 +3958,11 @@
       "symbol": "SKHYNIX",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 792.091136375,
-        "volume24h": 113752.6354
+        "markPrice": 794.880000398,
+        "volume24h": 113223.0671
       },
       "lighter": {
-        "fundingRate": -0.0009788896,
+        "fundingRate": 0.0002606536,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3971,11 +3971,11 @@
       "symbol": "SKHY",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 111.669937338,
-        "volume24h": 129775.36809999999
+        "markPrice": 112.030305822,
+        "volume24h": 128924.4302
       },
       "lighter": {
-        "fundingRate": -0.000656,
+        "fundingRate": 0.00019199999999999998,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -3984,37 +3984,37 @@
       "symbol": "SMCI",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 24.728760361,
-        "volume24h": 115487.4286
+        "markPrice": 24.768616048,
+        "volume24h": 110361.8565
       }
     },
     {
       "symbol": "SNDK",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 80.896021054,
-        "volume24h": 200528.9267
+        "markPrice": 81.167367955,
+        "volume24h": 208869.73129999998
       },
       "lighter": {
-        "fundingRate": -0.000936,
+        "fundingRate": 8.0e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -0.000106484374,
-        "markPrice": 80.82991683,
+        "fundingRate": 2.1283948e-05,
+        "markPrice": 81.07991288,
         "volume24h": 101854.375
       }
     },
     {
       "symbol": "SOXL",
       "grvt": {
-        "fundingRate": -0.00295,
-        "markPrice": 30.98581287,
-        "volume24h": 236245.8649
+        "fundingRate": 0.0,
+        "markPrice": 31.155000015,
+        "volume24h": 235912.5123
       },
       "lighter": {
-        "fundingRate": -0.001656,
+        "fundingRate": 0.00064,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4022,20 +4022,20 @@
     {
       "symbol": "SPACEX",
       "grvt": {
-        "fundingRate": 0.0029375,
-        "markPrice": 150.761587648,
-        "volume24h": 125021.8291
+        "fundingRate": 0.0,
+        "markPrice": 150.33718481,
+        "volume24h": 126067.5251
       }
     },
     {
       "symbol": "SPY",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 714.072433777,
-        "volume24h": 400651.2832
+        "markPrice": 714.905673375,
+        "volume24h": 385236.1416
       },
       "lighter": {
-        "fundingRate": 0.0,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4044,16 +4044,16 @@
       "symbol": "SQQQ",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 43.89830782,
-        "volume24h": 121627.6525
+        "markPrice": 43.750443503,
+        "volume24h": 121787.3959
       }
     },
     {
       "symbol": "STRC",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 98.331365984,
-        "volume24h": 120747.6691
+        "markPrice": 98.3909974,
+        "volume24h": 117865.2609
       },
       "lighter": {
         "fundingRate": 0.0,
@@ -4065,19 +4065,19 @@
       "symbol": "STXX",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 580.670000261,
-        "volume24h": 110478.3167
+        "markPrice": 582.279023481,
+        "volume24h": 110486.2026
       }
     },
     {
       "symbol": "TQQQ",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 47.31000002,
-        "volume24h": 131716.685
+        "markPrice": 47.523629252,
+        "volume24h": 130248.83799999999
       },
       "lighter": {
-        "fundingRate": -0.000416,
+        "fundingRate": 0.000472,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4086,17 +4086,17 @@
       "symbol": "TSLA",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 385.983199059,
-        "volume24h": 2272006.9924
+        "markPrice": 387.170000135,
+        "volume24h": 2299719.878
       },
       "lighter": {
-        "fundingRate": -2.3999999999999997e-05,
+        "fundingRate": 0.00028000000000000003,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 6.9735274e-05,
-        "markPrice": 385.59689089,
+        "fundingRate": 0.000144685626,
+        "markPrice": 386.71780231,
         "volume24h": 0.0
       }
     },
@@ -4104,8 +4104,8 @@
       "symbol": "TSM",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 331.410000149,
-        "volume24h": 305913.8963
+        "markPrice": 331.698796737,
+        "volume24h": 292928.2507
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -4117,48 +4117,48 @@
       "symbol": "UBER",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 57.934780455,
-        "volume24h": 203150.2904
+        "markPrice": 57.905586995,
+        "volume24h": 198230.4558
       }
     },
     {
       "symbol": "URNM",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 36.744891045,
-        "volume24h": 88103.6467
+        "markPrice": 36.751912,
+        "volume24h": 88056.4537
       }
     },
     {
       "symbol": "USAR",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 6.222874609,
-        "volume24h": 235828.57143
+        "markPrice": 6.240000001,
+        "volume24h": 230250.42866
       }
     },
     {
       "symbol": "UVXY",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 18.328451508,
-        "volume24h": 128718.51670000001
+        "markPrice": 18.370000006,
+        "volume24h": 128129.89300000001
       }
     },
     {
       "symbol": "V",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 433.41108352,
-        "volume24h": 120186.0122
+        "markPrice": 433.370000151,
+        "volume24h": 120702.6617
       }
     },
     {
       "symbol": "WDC",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 335.810839521,
-        "volume24h": 120362.7366
+        "markPrice": 336.548519545,
+        "volume24h": 120581.6617
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -4170,42 +4170,42 @@
       "symbol": "WMT",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 122.739547746,
-        "volume24h": 134055.3522
+        "markPrice": 122.853812553,
+        "volume24h": 138573.1644
       }
     },
     {
       "symbol": "XAG",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 41.872793553,
-        "volume24h": 1191253.73733
+        "markPrice": 41.929280054,
+        "volume24h": 1196417.19189
       },
       "lighter": {
-        "fundingRate": -8.0e-05,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 5.789087e-05,
-        "markPrice": 41.82177804,
+        "fundingRate": 5.3853625e-05,
+        "markPrice": 41.87281451,
         "volume24h": 0.0
       }
     },
     {
       "symbol": "XAUT",
       "grvt": {
-        "fundingRate": 0.000625,
-        "markPrice": 3544.01000071,
-        "volume24h": 103209.63463
+        "fundingRate": 0.0001875,
+        "markPrice": 3545.287708502,
+        "volume24h": 100802.68383
       }
     },
     {
       "symbol": "XAU",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 3563.838931409,
-        "volume24h": 2287288.52105
+        "markPrice": 3564.872844875,
+        "volume24h": 2234269.6748
       },
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -4213,28 +4213,28 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 4.9391797e-05,
-        "markPrice": 3560.00566093,
+        "fundingRate": 5.0009869e-05,
+        "markPrice": 3561.65937246,
         "volume24h": 0.0
       }
     },
     {
       "symbol": "XLE",
       "grvt": {
-        "fundingRate": 0.0,
-        "markPrice": 65.820000013,
-        "volume24h": 111119.3741
+        "fundingRate": 0.00665,
+        "markPrice": 66.346874669,
+        "volume24h": 117507.2482
       }
     },
     {
       "symbol": "XPD",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 941.63758329,
-        "volume24h": 629097.5528
+        "markPrice": 941.87702461,
+        "volume24h": 639305.48509
       },
       "lighter": {
-        "fundingRate": 3.2e-05,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4243,132 +4243,18 @@
       "symbol": "XPT",
       "grvt": {
         "fundingRate": 0.0,
-        "markPrice": 1438.090000287,
-        "volume24h": 715041.94776
+        "markPrice": 1438.021996606,
+        "volume24h": 708694.91851
       },
-      "lighter": {
-        "fundingRate": 4.0e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      },
-      "paradex": {
-        "fundingRate": 7.2981791e-05,
-        "markPrice": 1436.27284791,
-        "volume24h": 86.238
-      }
-    },
-    {
-      "symbol": "CXMT",
-      "lighter": {
-        "fundingRate": 3.2e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "1000FLOKI",
-      "lighter": {
-        "fundingRate": -0.00048,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "FOLKS",
-      "lighter": {
-        "fundingRate": 9.599999999999999e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "EVAA",
-      "lighter": {
-        "fundingRate": 9.599999999999999e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "XCU",
-      "lighter": {
-        "fundingRate": -0.00028000000000000003,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      },
-      "paradex": {
-        "fundingRate": 1.9846535e-05,
-        "markPrice": 5.97234982,
-        "volume24h": 394.45889999999997
-      }
-    },
-    {
-      "symbol": "CTR",
-      "lighter": {
-        "fundingRate": 9.599999999999999e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "NMR",
-      "lighter": {
-        "fundingRate": 9.599999999999999e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "TTWO",
-      "lighter": {
-        "fundingRate": 3.2e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "SOXX",
-      "lighter": {
-        "fundingRate": 0.0,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "ARC",
-      "lighter": {
-        "fundingRate": 0.001024,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "FF",
-      "lighter": {
-        "fundingRate": 9.599999999999999e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "ANT",
       "lighter": {
         "fundingRate": 0.000104,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 0.000297969934,
-        "markPrice": 139.93318611,
-        "volume24h": 4155.5422
-      }
-    },
-    {
-      "symbol": "ZHIPU",
-      "lighter": {
-        "fundingRate": 0.000336,
-        "markPrice": 0.0,
-        "volume24h": 0.0
+        "fundingRate": 5.5845877e-05,
+        "markPrice": 1436.59798657,
+        "volume24h": 86.238
       }
     },
     {
@@ -4380,25 +4266,17 @@
       }
     },
     {
-      "symbol": "WTI",
+      "symbol": "DIA",
       "lighter": {
-        "fundingRate": 0.002792,
+        "fundingRate": -0.00112914,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
     },
     {
-      "symbol": "TENCENT",
+      "symbol": "GEV",
       "lighter": {
         "fundingRate": 3.2e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "BRENTOIL",
-      "lighter": {
-        "fundingRate": 0.002512,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4412,20 +4290,15 @@
       }
     },
     {
-      "symbol": "SPCX",
+      "symbol": "SOXS",
       "lighter": {
-        "fundingRate": 3.2e-05,
+        "fundingRate": -0.000248,
         "markPrice": 0.0,
-        "volume24h": 0.0
-      },
-      "paradex": {
-        "fundingRate": 0.000181215042,
-        "markPrice": 150.60689268,
         "volume24h": 0.0
       }
     },
     {
-      "symbol": "GEV",
+      "symbol": "WEN",
       "lighter": {
         "fundingRate": 3.2e-05,
         "markPrice": 0.0,
@@ -4433,73 +4306,7 @@
       }
     },
     {
-      "symbol": "GME",
-      "lighter": {
-        "fundingRate": 3.2e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "XIAOMI",
-      "lighter": {
-        "fundingRate": 3.2e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "QNT",
-      "lighter": {
-        "fundingRate": 3.2e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "BB",
-      "lighter": {
-        "fundingRate": -0.0033439999999999998,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      },
-      "paradex": {
-        "fundingRate": 9.2289995e-05,
-        "markPrice": 13.99881559,
-        "volume24h": 559.04
-      }
-    },
-    {
-      "symbol": "ROBO",
-      "lighter": {
-        "fundingRate": -0.000336,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "UNITREE",
-      "lighter": {
-        "fundingRate": 3.2e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "NET",
-      "lighter": {
-        "fundingRate": 3.2e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      },
-      "paradex": {
-        "fundingRate": 7.4458999e-05,
-        "markPrice": 402.27491091,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "1000SHIB",
+      "symbol": "FOLKS",
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
@@ -4507,9 +4314,9 @@
       }
     },
     {
-      "symbol": "DUSK",
+      "symbol": "ARC",
       "lighter": {
-        "fundingRate": 0.0001,
+        "fundingRate": 0.001808,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4517,29 +4324,29 @@
     {
       "symbol": "PIPPIN",
       "lighter": {
-        "fundingRate": 0.0001,
+        "fundingRate": 0.00017352,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
     },
     {
-      "symbol": "1000PEPE",
+      "symbol": "UNITREE",
       "lighter": {
-        "fundingRate": 5.6e-05,
+        "fundingRate": 0.000224,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
     },
     {
-      "symbol": "1000BONK",
+      "symbol": "RAY",
       "lighter": {
-        "fundingRate": -0.00028000000000000003,
+        "fundingRate": -0.0014960000000000002,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
     },
     {
-      "symbol": "WEN",
+      "symbol": "CXMT",
       "lighter": {
         "fundingRate": 3.2e-05,
         "markPrice": 0.0,
@@ -4555,17 +4362,17 @@
       }
     },
     {
-      "symbol": "BOT",
+      "symbol": "DUSK",
       "lighter": {
-        "fundingRate": 3.2e-05,
+        "fundingRate": 0.0001,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
     },
     {
-      "symbol": "DIA",
+      "symbol": "SOXX",
       "lighter": {
-        "fundingRate": -0.00143106,
+        "fundingRate": 0.0,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4579,6 +4386,165 @@
       }
     },
     {
+      "symbol": "FF",
+      "lighter": {
+        "fundingRate": 9.599999999999999e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "BOT",
+      "lighter": {
+        "fundingRate": 3.2e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "TTWO",
+      "lighter": {
+        "fundingRate": 3.2e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "XCU",
+      "lighter": {
+        "fundingRate": 4.0e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      },
+      "paradex": {
+        "fundingRate": 0.000141762741,
+        "markPrice": 5.9922891,
+        "volume24h": 394.45889999999997
+      }
+    },
+    {
+      "symbol": "1000SHIB",
+      "lighter": {
+        "fundingRate": 9.599999999999999e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "CTR",
+      "lighter": {
+        "fundingRate": 9.599999999999999e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "EVAA",
+      "lighter": {
+        "fundingRate": 9.599999999999999e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "NET",
+      "lighter": {
+        "fundingRate": 2.3999999999999997e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      },
+      "paradex": {
+        "fundingRate": 5.0434343e-05,
+        "markPrice": 401.44598105,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "1000BONK",
+      "lighter": {
+        "fundingRate": -0.000112,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "BRENTOIL",
+      "lighter": {
+        "fundingRate": 0.001824,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "QNT",
+      "lighter": {
+        "fundingRate": 3.2e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "ZHIPU",
+      "lighter": {
+        "fundingRate": 0.000128,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "SPCX",
+      "lighter": {
+        "fundingRate": 3.2e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      },
+      "paradex": {
+        "fundingRate": -4.3674548e-05,
+        "markPrice": 150.14455558,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "1000PEPE",
+      "lighter": {
+        "fundingRate": 6.4e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "NMR",
+      "lighter": {
+        "fundingRate": 9.599999999999999e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "GME",
+      "lighter": {
+        "fundingRate": 3.2e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "WTI",
+      "lighter": {
+        "fundingRate": 0.002432,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "ROBO",
+      "lighter": {
+        "fundingRate": 8.800000000000001e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
       "symbol": "CAP",
       "lighter": {
         "fundingRate": 9.599999999999999e-05,
@@ -4587,27 +4553,53 @@
       }
     },
     {
-      "symbol": "SOXS",
+      "symbol": "BB",
       "lighter": {
-        "fundingRate": 0.0014960000000000002,
+        "fundingRate": -0.003144,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      },
+      "paradex": {
+        "fundingRate": 6.4300515e-05,
+        "markPrice": 14.01365274,
+        "volume24h": 559.04
+      }
+    },
+    {
+      "symbol": "1000FLOKI",
+      "lighter": {
+        "fundingRate": -3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
     },
     {
-      "symbol": "RAY",
+      "symbol": "XIAOMI",
       "lighter": {
-        "fundingRate": -0.002432,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
     },
     {
-      "symbol": "GBPUSD",
+      "symbol": "TENCENT",
       "lighter": {
-        "fundingRate": 0.0,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "ANT",
+      "lighter": {
+        "fundingRate": 3.2e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      },
+      "paradex": {
+        "fundingRate": 0.000204437953,
+        "markPrice": 140.14689782,
+        "volume24h": 4155.5422
       }
     },
     {
@@ -4627,23 +4619,7 @@
       }
     },
     {
-      "symbol": "STONK",
-      "lighter": {
-        "fundingRate": 9.599999999999999e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "DRV",
-      "lighter": {
-        "fundingRate": 9.599999999999999e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "MAGS",
+      "symbol": "GBPUSD",
       "lighter": {
         "fundingRate": 0.0,
         "markPrice": 0.0,
@@ -4651,9 +4627,9 @@
       }
     },
     {
-      "symbol": "DATA",
+      "symbol": "SHEIN",
       "lighter": {
-        "fundingRate": 9.599999999999999e-05,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4667,9 +4643,33 @@
       }
     },
     {
-      "symbol": "SHEIN",
+      "symbol": "STONK",
       "lighter": {
         "fundingRate": 3.2e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "DRV",
+      "lighter": {
+        "fundingRate": -0.000256,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "DATA",
+      "lighter": {
+        "fundingRate": 8.800000000000001e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "MAGS",
+      "lighter": {
+        "fundingRate": 0.0,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4685,31 +4685,7 @@
     {
       "symbol": "KRCOMP",
       "lighter": {
-        "fundingRate": -0.0008026728,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "AUDUSD",
-      "lighter": {
-        "fundingRate": 0.0,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "1000NOT",
-      "lighter": {
-        "fundingRate": 8.0e-06,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "SKHYNIXUSD",
-      "lighter": {
-        "fundingRate": -0.000688,
+        "fundingRate": 5.0e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4723,9 +4699,25 @@
       }
     },
     {
-      "symbol": "RAIL",
+      "symbol": "VARIATIONAL",
       "lighter": {
-        "fundingRate": 9.599999999999999e-05,
+        "fundingRate": 8.800000000000001e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "US10Y",
+      "lighter": {
+        "fundingRate": 0.0,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "NZDUSD",
+      "lighter": {
+        "fundingRate": 0.0,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4733,50 +4725,18 @@
     {
       "symbol": "US500",
       "lighter": {
-        "fundingRate": 0.0,
+        "fundingRate": 3.2e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": 5.5330682e-05,
-        "markPrice": 7154.93959493,
+        "fundingRate": 5.2133201e-05,
+        "markPrice": 7162.98797669,
         "volume24h": 0.0
       }
     },
     {
-      "symbol": "VARIATIONAL",
-      "lighter": {
-        "fundingRate": 9.599999999999999e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "SAMSUNGUSD",
-      "lighter": {
-        "fundingRate": -0.00064,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "H100",
-      "lighter": {
-        "fundingRate": 4.0e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "USDCAD",
-      "lighter": {
-        "fundingRate": 0.0,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "PFG",
+      "symbol": "KIOXIA",
       "lighter": {
         "fundingRate": 3.2e-05,
         "markPrice": 0.0,
@@ -4792,25 +4752,9 @@
       }
     },
     {
-      "symbol": "NZDUSD",
+      "symbol": "SKHYNIXUSD",
       "lighter": {
-        "fundingRate": 0.0,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "PURRDAT",
-      "lighter": {
-        "fundingRate": 3.2e-05,
-        "markPrice": 0.0,
-        "volume24h": 0.0
-      }
-    },
-    {
-      "symbol": "US10Y",
-      "lighter": {
-        "fundingRate": 0.0,
+        "fundingRate": 0.000144,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4824,6 +4768,22 @@
       }
     },
     {
+      "symbol": "PFG",
+      "lighter": {
+        "fundingRate": 3.2e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "PURRDAT",
+      "lighter": {
+        "fundingRate": 3.2e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
       "symbol": "US100",
       "lighter": {
         "fundingRate": 3.2e-05,
@@ -4831,23 +4791,63 @@
         "volume24h": 0.0
       },
       "paradex": {
-        "fundingRate": -8.2444551e-05,
-        "markPrice": 26737.55792724,
+        "fundingRate": 7.801858e-06,
+        "markPrice": 26768.91234115,
         "volume24h": 2029.5386899999999
       }
     },
     {
-      "symbol": "STABLECOINX",
+      "symbol": "RAIL",
       "lighter": {
-        "fundingRate": -0.021551999999999998,
+        "fundingRate": 9.599999999999999e-05,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
     },
     {
-      "symbol": "KIOXIA",
+      "symbol": "AUDUSD",
       "lighter": {
-        "fundingRate": 3.2e-05,
+        "fundingRate": 0.0,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "USDCAD",
+      "lighter": {
+        "fundingRate": 0.0,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "SAMSUNGUSD",
+      "lighter": {
+        "fundingRate": 6.4e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "H100",
+      "lighter": {
+        "fundingRate": -0.018520000000000002,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "1000NOT",
+      "lighter": {
+        "fundingRate": 6.4e-05,
+        "markPrice": 0.0,
+        "volume24h": 0.0
+      }
+    },
+    {
+      "symbol": "STABLECOINX",
+      "lighter": {
+        "fundingRate": -0.021384,
         "markPrice": 0.0,
         "volume24h": 0.0
       }
@@ -4856,23 +4856,23 @@
       "symbol": "DIME",
       "paradex": {
         "fundingRate": 0.0,
-        "markPrice": 0.015495,
-        "volume24h": 761.24929
+        "markPrice": 0.01544,
+        "volume24h": 782.47991
       }
     },
     {
       "symbol": "NG",
       "paradex": {
-        "fundingRate": 0.001904481383,
-        "markPrice": 2.81735746,
+        "fundingRate": 0.001289276489,
+        "markPrice": 2.82349006,
         "volume24h": 106614.25480000002
       }
     },
     {
       "symbol": "NKE",
       "paradex": {
-        "fundingRate": 5.0000013e-05,
-        "markPrice": 32.30350842,
+        "fundingRate": -1.3725799e-05,
+        "markPrice": 32.20237955,
         "volume24h": 0.0
       }
     },
@@ -4880,12 +4880,12 @@
       "symbol": "USDC",
       "paradex": {
         "fundingRate": 0.0,
-        "markPrice": 0.99979367,
+        "markPrice": 0.99979121,
         "volume24h": 0.0
       }
     }
   ],
-  "timestamp": "2027-01-02T10:08:43+00:00",
+  "timestamp": "2027-01-02T11:08:00+00:00",
   "exchanges": [
     "hyperliquid",
     "grvt",
